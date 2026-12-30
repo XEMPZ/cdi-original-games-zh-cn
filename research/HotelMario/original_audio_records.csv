@@ -1,0 +1,137 @@
+﻿game,file,file_no,channel,coding,start_LSN,end_LSN,num_audio_sectors,physical_span_seconds,eor,eof,ledger_ids,ledger_states,ledger_span_percent,classification,payload_sha256,identical_group_count,content_class
+hotel,bumper.rtf,1,15,01,2592,3184,149,7.907,False,False,,,0.0,no_ledger_overlap,7e80a3b1e540bb9708c6da16a96161b3d06ccd3788221a256fdb1f3adee44bbb,1,stereo_music
+hotel,intro.rtf,1,15,04,3369,7017,229,48.653,True,False,hotel3 hotel4 hotel5 hotel6 hotel7 hotel8 hotel9 hotel10 hotel11 hotel12 hotel13,slots_all,65.6,ledger_present,9472975bf6731b1ed7ebc7e4c3e73aeeba6fd351f86152710fd05d2c2b8212ef,1,cutscene_mono_review
+hotel,intro.rtf,1,15,01,7140,10220,771,41.08,True,False,,,0.0,no_ledger_overlap,7089418311b7bf01222815496ee8f209ae2dc3cb37f857879472bee2037b3c4e,1,stereo_music
+hotel,intro.rtf,1,15,01,10678,16954,1570,83.693,False,False,,,0.0,no_ledger_overlap,13b6fcd8e86cd6cea2bf023f292c9746ac87ccf64c73777875912990cb8c5a42,1,stereo_music
+hotel,intro.rtf,1,13,01,10676,20424,2438,129.987,False,False,,,0.0,no_ledger_overlap,b8c1348bf10239ce3a6814af2c8a698e9a6174f5707fec6aa25105eab29ec50e,1,stereo_music
+hotel,intro.rtf,1,12,01,10677,20425,2438,129.987,False,False,,,0.0,no_ledger_overlap,394c751e4155aef745db1cbf7938d2cecf99d7aa70875265ef55d74128291049,1,stereo_music
+hotel,intro.rtf,1,14,01,10679,20435,2440,130.093,False,False,,,0.0,no_ledger_overlap,7be50d583f77c6f7e957d4702e2af4e67451cd4d0fc2a569d9b2e5e135dd5872,1,stereo_music
+hotel,exit.rtf,1,15,04,20697,24553,242,51.427,True,False,,,0.0,no_ledger_overlap,0ee01aeb567655f60e1b80b099da31dd80b76eb908271e2a3b16e303b28ad6b8,1,cutscene_mono_review
+hotel,exit.rtf,1,15,04,24616,27400,175,37.133,True,False,hotel68 hotel69 hotel70,slots_all,33.4,ledger_present,f515a52790e3721c1fc411838ffcd1bdac9de192ecc6b10ad72530eab9333f01,1,cutscene_mono_review
+hotel,L0_av.rtf,1,15,00,28489,28489,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,28745,28745,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,29017,29017,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,29289,29289,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,29545,29545,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,29817,29817,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,30089,30089,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,30345,30345,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,30617,30617,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L0_av.rtf,1,15,00,30889,30889,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,32014,32014,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,32270,32270,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,32526,32526,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,32782,32782,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,33038,33038,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,33294,33294,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,33550,33550,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,33806,33806,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,34062,34062,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_av.rtf,1,15,00,34318,34318,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L1_am.rtf,1,15,04,34367,35055,44,9.187,True,False,hotel14,slots_partial,58.2,ledger_partial_or_missing,7e8607858f4e929a513c2f70630f4baa0a3455b13817b51291b9941107cbd07d,1,cutscene_mono_review
+hotel,L1_am.rtf,1,15,04,45277,46221,60,12.6,True,False,hotel15 hotel16,slots_all,13.8,ledger_present,58caf298fe3fc752a53d6294fe047ca7a0b1eab2ea9a7c23c65e4af7ab8d4975,1,cutscene_mono_review
+hotel,L1_am.rtf,1,15,01,35072,45028,2486,132.76,True,False,,,0.0,no_ledger_overlap,5918a77b71f7228cfcbe3aa3ee86c3cac2cfd9a02ecd7d1e0252c5134ad46b2f,1,stereo_music
+hotel,L1_am.rtf,1,14,01,35073,45221,2534,135.32,True,False,,,0.0,no_ledger_overlap,939e420dc17614a5290f95b42a70bcba79b145998d5b07de1cc8b39f5669ad80,1,stereo_music
+hotel,L1_am.rtf,1,13,01,35074,45226,2535,135.373,True,False,,,0.0,no_ledger_overlap,f62ca4a403869415c70ca9f91477c8cd77cf32639b937f86f507513678732d38,1,stereo_music
+hotel,L1_am.rtf,1,12,01,35075,44831,2440,130.093,False,False,,,0.0,no_ledger_overlap,3894655f119dfd13fd25676d62d9b50702c24cdc16a9f9cb7388b6abc07a65c9,1,stereo_music
+hotel,L2_av.rtf,1,15,00,47332,47332,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,47604,47604,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,47876,47876,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,48148,48148,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,48420,48420,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,48692,48692,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,48964,48964,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,49236,49236,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,49508,49508,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_av.rtf,1,15,00,49764,49764,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L2_am.rtf,1,15,04,49859,52771,183,38.84,True,False,hotel17 hotel18 hotel19 hotel20 hotel21,slots_all,24.3,ledger_present,2cc86b77749d1eed5232ca36070fa01e1ea21e3cd7050381efa0065296c4f188,1,cutscene_mono_review
+hotel,L2_am.rtf,1,15,04,63064,64744,106,22.413,True,False,hotel22 hotel23,slots_all,31.5,ledger_present,7bd2caccbb949f192262d28b8170f9159297ffc07d6d030faf5c027a54dfbfbb,1,cutscene_mono_review
+hotel,L2_am.rtf,1,15,01,52774,62714,2484,132.547,True,False,,,0.0,no_ledger_overlap,5866bded6882773d472024a4361fce5f8f0c2eb425edf79e396dc871391141d8,1,stereo_music
+hotel,L2_am.rtf,1,14,01,52775,62923,2536,135.32,True,False,,,0.0,no_ledger_overlap,30af30b359eaeb3543245af88973d700d22e4394cd33a6a1a3b1869175295af3,1,stereo_music
+hotel,L2_am.rtf,1,13,01,52776,63004,2556,136.387,True,False,,,0.0,no_ledger_overlap,58aee37aa14bada1c29168bd502d41830fe974dafedf732a2f47531cdbdd9915,1,stereo_music
+hotel,L2_am.rtf,1,12,01,52777,62525,2438,129.987,False,False,,,0.0,no_ledger_overlap,90c695e1df6267f4911bccc64d8668fcd5386bc01224567997d42d0386a3a6c8,1,stereo_music
+hotel,L3_av.rtf,1,15,00,65898,65898,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,66170,66170,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,66442,66442,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,66714,66714,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,66986,66986,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,67258,67258,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,67530,67530,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,67802,67802,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,68074,68074,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_av.rtf,1,15,00,68330,68330,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L3_am.rtf,1,15,04,68434,70626,138,29.24,True,False,hotel24 hotel25 hotel26 hotel27 hotel28 hotel29 hotel30 hotel31,slots_all,44.9,ledger_present,709a2813633ffa7cf9eb4e80a0dafb5feeadb19fcff42feba1a26fb089d87233,1,cutscene_mono_review
+hotel,L3_am.rtf,1,15,04,81017,81961,60,12.6,True,False,hotel32 hotel33,slots_all,22.2,ledger_present,7b09a004d623a44a564bb92a675477b34963b352b3e4217454b88a89b051c08d,1,cutscene_mono_review
+hotel,L3_am.rtf,1,15,01,70636,80576,2484,132.547,True,False,,,0.0,no_ledger_overlap,0714eeff3d29183b508147e174fd8cfe0296f9685eca1cc1c62541ae9fb60179,1,stereo_music
+hotel,L3_am.rtf,1,14,01,70637,80701,2515,134.2,True,False,,,0.0,no_ledger_overlap,5ba6f590d9836a1e03d9bb618219905b13e8b13675c507c93e6ff7a77c97b4ff,1,stereo_music
+hotel,L3_am.rtf,1,13,01,70638,80970,2582,137.773,True,False,,,0.0,no_ledger_overlap,743d9f5a79d751913e8eb8c292978223417e41278decafae18332806e768380b,1,stereo_music
+hotel,L3_am.rtf,1,12,01,70639,80387,2438,129.987,False,False,,,0.0,no_ledger_overlap,7720925ea5d904965d7ea800777e1a1dc9201419de2112e4769322fe8d65d483,1,stereo_music
+hotel,L4_av.rtf,1,15,00,83152,83152,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,83424,83424,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,83696,83696,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,83968,83968,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,84240,84240,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,84512,84512,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,84784,84784,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,85056,85056,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,85328,85328,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_av.rtf,1,15,00,85584,85584,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L4_am.rtf,1,15,04,85669,87925,142,30.093,True,False,hotel34 hotel35 hotel36 hotel37 hotel38 hotel39 hotel40,slots_all slots_partial,40.0,ledger_partial_or_missing,9b0ce72e2dac548e47fec8d801f81bd76763f335e5839ff249ee40afa037b248,1,cutscene_mono_review
+hotel,L4_am.rtf,1,15,04,98055,98631,37,7.693,True,False,hotel41,slots_all,30.7,ledger_present,8aebb832e86d557ab0ef79d49bf4f631b965fcc28633010f0f942b20db2c4f31,1,cutscene_mono_review
+hotel,L4_am.rtf,1,15,01,87938,97878,2484,132.547,True,False,,,0.0,no_ledger_overlap,21125fb719556c8a78453b60858abeb081ee9d436f97e3ee120f5c8cbb6af9dc,1,stereo_music
+hotel,L4_am.rtf,1,14,01,87939,97915,2493,133.027,True,False,,,0.0,no_ledger_overlap,b635bc3b11dcb28894d4a0906f4aa21b44c344afda8c4bde64d05605cab0fa22,1,stereo_music
+hotel,L4_am.rtf,1,13,01,87940,98032,2522,134.573,True,False,,,0.0,no_ledger_overlap,0d69c599a1eda27488d3e85342dd9ca7db2bcf38467538ebbbf45850f0a048f2,1,stereo_music
+hotel,L4_am.rtf,1,12,01,87941,97689,2438,129.987,False,False,,,0.0,no_ledger_overlap,f9e222c4389f9ce30313769675d7adbfa56728d7f3bfb1d45bf5b2eeec735123,1,stereo_music
+hotel,L5_av.rtf,1,15,00,100006,100006,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,100278,100278,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,100550,100550,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,100822,100822,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,101094,101094,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,101366,101366,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,101638,101638,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,101910,101910,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,102182,102182,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_av.rtf,1,15,00,102438,102438,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L5_am.rtf,1,15,04,102515,104995,156,33.08,True,False,hotel42 hotel43 hotel44 hotel45 hotel46 hotel47,slots_all slots_partial,27.3,ledger_partial_or_missing,a7597223bc1daf21a0cc57a24eef045a242ddcc147f902457a64cc10245c425d,1,cutscene_mono_review
+hotel,L5_am.rtf,1,15,04,115239,116263,65,13.667,True,False,hotel48,slots_all,40.7,ledger_present,3369c162b130af25769d52254d29c5ce92b558b0e75381fbe40a69d1eabde647,1,cutscene_mono_review
+hotel,L5_am.rtf,1,15,01,105000,114940,2486,132.547,True,False,,,0.0,no_ledger_overlap,8294317a273874b1f0726859241697f1b449e1a696d707ff841fa8e818ac9bb2,1,stereo_music
+hotel,L5_am.rtf,1,14,01,105001,115201,2549,136.013,True,False,,,0.0,no_ledger_overlap,cbeb1e00a62cc3f0b92229e03d1c64d9ebd46e0df5a724c1efc1295d7299a538,1,stereo_music
+hotel,L5_am.rtf,1,13,01,105002,115202,2549,136.013,True,False,,,0.0,no_ledger_overlap,124381b618346807b6665c8944fbccf47e8a37f81320ac2e224a0afe9f2b0727,1,stereo_music
+hotel,L5_am.rtf,1,12,01,105003,114751,2438,129.987,False,False,,,0.0,no_ledger_overlap,6913be81ac734ea2384240f6fb824ad8fe3b8f60eece627dab821f3cc2e5df19,1,stereo_music
+hotel,L7_av.rtf,1,15,00,117836,117836,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,118156,118156,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,118476,118476,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,118796,118796,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,119116,119116,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,119436,119436,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,119756,119756,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,120076,120076,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,120396,120396,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_av.rtf,1,15,00,120716,120716,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L7_am.rtf,1,15,04,120783,122479,107,22.627,True,False,hotel49 hotel50 hotel51 hotel52 hotel53 hotel54,slots_all,41.8,ledger_present,42519b58eeaa225afa854b064a92693891f63f3d2aa27fb42730e09bc2340b5b,1,cutscene_mono_review
+hotel,L7_am.rtf,1,15,04,132713,133273,36,7.48,True,False,hotel55,slots_all,40.1,ledger_present,8590fd80424ae7b5ef1861d6cdd9247b64e549fca91ceff58231c7bee62d3940,1,cutscene_mono_review
+hotel,L7_am.rtf,1,15,01,122494,132434,2484,132.547,True,False,,,0.0,no_ledger_overlap,3a4a78dfac0c580f783b89fa3465a3280fbc44cc1b44ad17132c152b973c19a9,1,stereo_music
+hotel,L7_am.rtf,1,14,01,122495,132691,2351,135.96,True,False,,,0.0,no_ledger_overlap,1796e9f302ec8996b0b8c0694870e00a022da51d129228b035bb53a272157159,1,stereo_music
+hotel,L7_am.rtf,1,13,01,122496,132672,2543,135.693,True,False,,,0.0,no_ledger_overlap,5c9aaaad71eaa62b460479f55cf4b7733b7db8b707533646399dd384d9f92c42,1,stereo_music
+hotel,L7_am.rtf,1,12,01,122497,132245,2438,129.987,False,False,,,0.0,no_ledger_overlap,375cf77fcae8c74de6e36dce8f4fbcf7f20060f61aa74ed86f309769e9e24170,1,stereo_music
+hotel,L8_av.rtf,1,15,00,135442,135442,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,135762,135762,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,136082,136082,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,136402,136402,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,136722,136722,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,137042,137042,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,137362,137362,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,137682,137682,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,138002,138002,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,138322,138322,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,138642,138642,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,138962,138962,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,139282,139282,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,139602,139602,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_av.rtf,1,15,00,139922,139922,1,0.013,True,False,,,0.0,no_ledger_overlap,54f902d099a15a6a4ae842b8e9d04b5e2df1757c06131dfc1c507b15f0851074,85,short_transition_sound
+hotel,L8_am.rtf,1,15,04,140014,142398,150,31.8,True,False,hotel56 hotel57 hotel58 hotel59 hotel60 hotel61 hotel62,slots_all slots_partial,33.8,ledger_partial_or_missing,953f14faadb53a64cad72934e2422e323bf55c9471ac25c8223d35df5ee7d4ab,1,cutscene_mono_review
+hotel,L8_am.rtf,1,15,04,152627,153667,66,13.88,True,False,hotel63 hotel64 hotel65 hotel66 hotel67,not_included,43.5,ledger_partial_or_missing,d7370e3378d3c14ef7a3c349a253d194fcc02495e579a083d63e58fb30675f6a,1,cutscene_mono_review
+hotel,L8_am.rtf,1,15,01,142404,152392,2496,133.187,True,False,,,0.0,no_ledger_overlap,399a7749ea530d611b452d69f838b36374fa5339db99d7535084e02dc49242d1,1,stereo_music
+hotel,L8_am.rtf,1,14,01,142405,152469,2516,134.2,True,False,,,0.0,no_ledger_overlap,c620e40e9bd8af6359e4045a1294cdbbd587f84012359a5fee0013826f7be265,1,stereo_music
+hotel,L8_am.rtf,1,13,01,142406,152606,2550,136.013,True,False,,,0.0,no_ledger_overlap,f90d7c815219d6520df950419114e91da9ba8004c9c4bb695b39cf053403ae97,1,stereo_music
+hotel,L8_am.rtf,1,12,01,142407,152207,2451,130.68,False,False,,,0.0,no_ledger_overlap,6b4437dd9ef5e73fcee3f4bd78e6a3df0e3ed09c708ad9368e33874f6e3e6285,1,stereo_music

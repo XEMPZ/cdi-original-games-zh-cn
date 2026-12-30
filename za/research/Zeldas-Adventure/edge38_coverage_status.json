@@ -1,0 +1,42 @@
+{
+  "native_entries": 430,
+  "distinct_adpcm_payloads": 421,
+  "captioned_entries": 420,
+  "caption_events": 885,
+  "non_captioned_entries": [
+    26,
+    140,
+    182,
+    183,
+    211,
+    213,
+    232,
+    280,
+    288,
+    412
+  ],
+  "non_captioned_status": "played and cleared; short effects/ambiguous material, not established as missing dialogue",
+  "foreign_candidate_events": 30,
+  "foreign_safe_or_pragmatic": 15,
+  "uncertain_events": 15,
+  "uncertain_distinct_payload_time": 13,
+  "uncertain_breakdown": {
+    "UNKNOWN": 5,
+    "PARTIAL_LEXICAL_NO_PATCH": 4,
+    "PARTIAL_STRONG": 4,
+    "PARTIAL_CONTEXT": 2
+  },
+  "uncertain_policy": "unresolved/partial; experimental release accepted; no full-translation claim",
+  "background_bank10_tail": "0.904s unconfirmed; not part of 430 NPC voice table",
+  "runtime": {
+    "fast_native_entries": 430,
+    "fast_caption_events": 885,
+    "one_x_entries": 53,
+    "one_x_caption_events": 112,
+    "tutorial": 55,
+    "opening": 14,
+    "shrine_ending_previous_clut1": 38,
+    "shrine2_final": 3,
+    "movie_head_pairs": 23500
+  }
+}

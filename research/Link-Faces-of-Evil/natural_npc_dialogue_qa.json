@@ -1,0 +1,46 @@
+{
+  "game": "link",
+  "cs": 8,
+  "tag": "qa_save_route/link/runs/ldtalkfull",
+  "source_span": [
+    143865,
+    144553
+  ],
+  "read_span": [
+    609,
+    1078
+  ],
+  "matched": 2,
+  "rows": [
+    {
+      "id": "link35",
+      "clip": 8,
+      "matched": 19,
+      "span": [
+        620,
+        800
+      ],
+      "best": 1.0,
+      "CDIC_hits": 195,
+      "CDIC_span": [
+        609,
+        803
+      ]
+    },
+    {
+      "id": "link36",
+      "clip": 8,
+      "matched": 26,
+      "span": [
+        820,
+        1070
+      ],
+      "best": 1.0,
+      "CDIC_hits": 254,
+      "CDIC_span": [
+        813,
+        1066
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "game": "link",
+  "version": "r6clean",
+  "source_size": 601580448,
+  "source_sha256": "3b03f3ba79ffb43e3c11f6a362142fe66b28df9a3b57888120c4e25e4197f78b",
+  "target_size": 601580448,
+  "target_sha256": "5d31b85743a9c37925053570f17301787c37009f811ded08f3315d2b3275e38b",
+  "patch_filename": "Link-Faces-of-Evil-zh-CN-r6clean.xdelta",
+  "patch_sha256": "bcb0343dcef464aa620ff6f3f6dfced042eefe3521ba990e5649202ee7684b47",
+  "cue_filename": "Link-Faces-of-Evil-zh-CN-r6clean.cue",
+  "cue_sha256": "84c379089229cb3476fa8ebc37d14dc7026774a81f9f703e52671b4302cd0f82",
+  "bin_filename": "Link-Faces-of-Evil-zh-CN-r6clean.bin"
+}

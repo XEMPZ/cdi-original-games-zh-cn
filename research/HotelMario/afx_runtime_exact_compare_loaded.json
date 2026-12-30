@@ -1,0 +1,38 @@
+{
+  "L2_1": {
+    "matches": 16,
+    "mismatch": [],
+    "bank_lsn": 47269,
+    "exit": 0
+  },
+  "L2_10": {
+    "matches": 16,
+    "mismatch": [],
+    "bank_lsn": 49712,
+    "exit": 0
+  },
+  "L5_10": {
+    "matches": 16,
+    "mismatch": [],
+    "bank_lsn": 102380,
+    "exit": 0
+  },
+  "L3_1": {
+    "matches": 16,
+    "mismatch": [],
+    "bank_lsn": 65836,
+    "exit": 0
+  },
+  "L7_10": {
+    "matches": 16,
+    "mismatch": [],
+    "bank_lsn": 120652,
+    "exit": 0
+  },
+  "L8_14": {
+    "matches": 16,
+    "mismatch": [],
+    "bank_lsn": 139533,
+    "exit": 0
+  }
+}

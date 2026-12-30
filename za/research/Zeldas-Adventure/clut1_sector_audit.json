@@ -1,0 +1,20 @@
+{
+  "game": "za",
+  "sectors": 219900,
+  "original_audio_sectors": 84128,
+  "candidate_audio_sha256": "dbc4311fa901c2ff4079e151bd2d4cb15adf34bee7584705a5888e73f05ddc56",
+  "expected_audio_sha256": "dbc4311fa901c2ff4079e151bd2d4cb15adf34bee7584705a5888e73f05ddc56",
+  "bad_audio_sectors": [],
+  "bad_header_sectors_vs_zh_baseline": [],
+  "invalid_changed_sectors": [],
+  "changed_sectors": 1871,
+  "form_counts": {
+    "form1": 63,
+    "form2": 1808
+  },
+  "modified_files": {
+    "cdi_zelda": 63,
+    "zelda_rl.rtf": 1808
+  },
+  "valid": true
+}

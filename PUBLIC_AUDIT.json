@@ -1,0 +1,26 @@
+{
+  "valid": true,
+  "content_files": 143,
+  "content_bytes": 4288478,
+  "extensions": {
+    ".md": 15,
+    ".png": 6,
+    ".html": 4,
+    ".json": 73,
+    "": 2,
+    ".sha256": 2,
+    ".py": 9,
+    ".txt": 3,
+    ".csv": 30
+  },
+  "issues": [],
+  "checks": [
+    "strict extension whitelist",
+    "image signature and size",
+    "UTF8 text",
+    "private path and secret pattern screening",
+    "ZA nested manifest separately verified",
+    "no full ROM, BIOS, audio, video, font, model or original media payloads",
+    "gitattributes preserves binary/text checksums"
+  ]
+}

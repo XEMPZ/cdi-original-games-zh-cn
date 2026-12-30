@@ -1,0 +1,53 @@
+{
+  "r4_animation_sha": "584fd3d54d45914875b27754a7dcbd8e868ba75c1b568b1185c7fa455a560bca",
+  "r6_animation_sha": "584fd3d54d45914875b27754a7dcbd8e868ba75c1b568b1185c7fa455a560bca",
+  "r5_to_r6_payload_delta": [
+    [
+      3177,
+      [
+        [
+          787,
+          24,
+          26
+        ]
+      ]
+    ],
+    [
+      125737,
+      [
+        [
+          787,
+          24,
+          26
+        ]
+      ]
+    ],
+    [
+      245856,
+      [
+        [
+          787,
+          24,
+          26
+        ]
+      ]
+    ]
+  ],
+  "all_three_runtime_font_same": "407297aece43ef91898e0160d1bfca7562e44c1e5a310395c1a0e101557665aa",
+  "module": [
+    [
+      0,
+      134570,
+      "70cd118abbf2175de02d3831c9da8573047abed0051a4bc149aa8146b9f79f6a",
+      "e84d37"
+    ]
+  ],
+  "r4_module": [
+    [
+      0,
+      134464,
+      "6f6fa4832b118c3f8775e45947b2610bf550b250c22d8ff98ce8be04c183f74b",
+      "e0e05d"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "hotel",
+  "sha256": "3719771c139688756a314143e83f3d3657d853accef7152cd43a9b34052675f6",
+  "sectors": 156100,
+  "original_audio_sectors": 81703,
+  "candidate_audio_sha256": "de5d142812555951d831549d28ed897e4012b44f3aa27d0cc3db73590cd71a99",
+  "expected_audio_sha256": "de5d142812555951d831549d28ed897e4012b44f3aa27d0cc3db73590cd71a99",
+  "bad_audio_sectors": [],
+  "bad_header_sectors_vs_zh_baseline": [],
+  "invalid_changed_sectors": [],
+  "changed_sectors": 1828,
+  "form_counts": {
+    "form2": 1828
+  },
+  "modified_files": {
+    "intro.rtf": 408,
+    "exit.rtf": 184,
+    "L1_am.rtf": 118,
+    "L2_am.rtf": 266,
+    "L3_am.rtf": 192,
+    "L4_am.rtf": 167,
+    "L5_am.rtf": 186,
+    "L7_am.rtf": 152,
+    "L8_am.rtf": 155
+  },
+  "valid": true,
+  "candidate_version": "hotel_r9"
+}

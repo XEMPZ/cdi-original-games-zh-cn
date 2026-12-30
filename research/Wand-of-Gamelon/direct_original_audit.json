@@ -1,0 +1,29 @@
+{
+  "game": "wand",
+  "valid": true,
+  "sectors": 265512,
+  "original_sha256": "7def89c471cba53e4f2c40ce9b8685d6dde5a842bba2f7016484c204d1bf7600",
+  "target_sha256": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+  "original_header_sha256": "5850c50aac9ae5906b751682675c9f04962fc2de914b64abc86169dc4d9a5970",
+  "target_header_sha256": "5850c50aac9ae5906b751682675c9f04962fc2de914b64abc86169dc4d9a5970",
+  "header_changed_sectors": 0,
+  "header_byte_offsets": {},
+  "header_changed_lsn": [],
+  "original_audio_sha256": "a06c823ff36e30073d2d2dd33beadce04bc0e264ca4675d243896b474ebee274",
+  "target_audio_sha256": "a06c823ff36e30073d2d2dd33beadce04bc0e264ca4675d243896b474ebee274",
+  "audio_sectors": 57330,
+  "bad_audio": [],
+  "changed_sectors": 8267,
+  "changed_forms": {
+    "form1": 8144,
+    "form2": 123
+  },
+  "changed_files": {
+    "cdi_zelda": 11,
+    "zanim.rtr": 8127,
+    "zdata.rtr": 43,
+    "zdata1.rtr": 43,
+    "zdata2.rtr": 43
+  },
+  "bad_integrity": []
+}

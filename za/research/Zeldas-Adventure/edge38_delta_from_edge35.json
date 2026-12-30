@@ -1,0 +1,77 @@
+{
+  "source_sha": "bc338129ace099d42d8c87e47ff8c2023bc15cf6f537c95719c6a384e30117dd",
+  "target_sha": "4a2f42f9099e25405f138b0413ae656f43d2cc42b658e67bcf658bf94c363862",
+  "sectors": 219900,
+  "changed_form1_vs_edge35": [
+    2304,
+    2306,
+    2310,
+    2311,
+    2335
+  ],
+  "events_equal_except_five": [
+    {
+      "idx": 21,
+      "cue_before": "za18",
+      "cue_after": "edge21_0",
+      "offset": "2436",
+      "ticks": [
+        "0",
+        "288"
+      ],
+      "old_chars": 16,
+      "new_chars": 16
+    },
+    {
+      "idx": 90,
+      "cue_before": "za269",
+      "cue_after": "edge90_0",
+      "offset": "7190",
+      "ticks": [
+        "9",
+        "118"
+      ],
+      "old_chars": 9,
+      "new_chars": 9
+    },
+    {
+      "idx": 201,
+      "cue_before": "edge201_0",
+      "cue_after": "edge201_0",
+      "offset": "15410",
+      "ticks": [
+        "0",
+        "440"
+      ],
+      "old_chars": 23,
+      "new_chars": 23
+    },
+    {
+      "idx": 203,
+      "cue_before": "dotIndex203_0",
+      "cue_after": "edge203_0",
+      "offset": "15486",
+      "ticks": [
+        "0",
+        "345"
+      ],
+      "old_chars": 14,
+      "new_chars": 14
+    },
+    {
+      "idx": 225,
+      "cue_before": "edge225_0",
+      "cue_after": "edge225_0",
+      "offset": "16316",
+      "ticks": [
+        "0",
+        "332"
+      ],
+      "old_chars": 16,
+      "new_chars": 16
+    }
+  ],
+  "unchanged_offsets_ticks_counts": true,
+  "unchanged_module_except_table_crc": true,
+  "unchanged_atlas_movie": true
+}

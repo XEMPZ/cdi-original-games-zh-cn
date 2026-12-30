@@ -1,0 +1,142 @@
+{
+  "unique_glyphs": 159,
+  "three_fonts_equal": true,
+  "glyph_pixel_bytes_verified": true,
+  "rows": [
+    {
+      "index": 0,
+      "offset": 850,
+      "position": 3866
+    },
+    {
+      "index": 1,
+      "offset": 874,
+      "position": 3890
+    },
+    {
+      "index": 2,
+      "offset": 894,
+      "position": 3896
+    },
+    {
+      "index": 3,
+      "offset": 912,
+      "position": 3902
+    },
+    {
+      "index": 4,
+      "offset": 930,
+      "position": 3902
+    },
+    {
+      "index": 5,
+      "offset": 948,
+      "position": 3854
+    },
+    {
+      "index": 6,
+      "offset": 974,
+      "position": 3920
+    },
+    {
+      "index": 7,
+      "offset": 988,
+      "position": 3914
+    },
+    {
+      "index": 8,
+      "offset": 1004,
+      "position": 3914
+    },
+    {
+      "index": 9,
+      "offset": 1020,
+      "position": 3950
+    },
+    {
+      "index": 10,
+      "offset": 1030,
+      "position": 3908
+    },
+    {
+      "index": 11,
+      "offset": 1046,
+      "position": 3926
+    },
+    {
+      "index": 12,
+      "offset": 1060,
+      "position": 3842
+    },
+    {
+      "index": 13,
+      "offset": 1088,
+      "position": 3872
+    },
+    {
+      "index": 14,
+      "offset": 1110,
+      "position": 3896
+    },
+    {
+      "index": 15,
+      "offset": 1128,
+      "position": 3860
+    },
+    {
+      "index": 16,
+      "offset": 1152,
+      "position": 3884
+    },
+    {
+      "index": 17,
+      "offset": 1172,
+      "position": 3872
+    },
+    {
+      "index": 18,
+      "offset": 1194,
+      "position": 3878
+    },
+    {
+      "index": 19,
+      "offset": 1216,
+      "position": 3878
+    },
+    {
+      "index": 20,
+      "offset": 1238,
+      "position": 3884
+    },
+    {
+      "index": 21,
+      "offset": 1258,
+      "position": 3884
+    },
+    {
+      "index": 22,
+      "offset": 1278,
+      "position": 3848
+    },
+    {
+      "index": 23,
+      "offset": 1304,
+      "position": 3842
+    },
+    {
+      "index": 24,
+      "offset": 1332,
+      "position": 3902
+    },
+    {
+      "index": 25,
+      "offset": 1350,
+      "position": 3842
+    },
+    {
+      "index": 26,
+      "offset": 1378,
+      "position": 3842
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+2887e6af192b40f161611cfdbcb53ad2d9bd3e5378a2b562fd8241ae15022f5e  Hotel-Mario-zh-CN-r9-patch.zip
+f288f4b79bfdbf46090b422437d6c90374774b2af3b64f9e35b8d1209a1fe6d4  Link-Faces-of-Evil-zh-CN-r6clean-patch.zip
+dbfc4f8352d92c85c6bb7b154d0f27bb5326a411d3816980df518e225372a333  Zelda-Wand-of-Gamelon-zh-CN-r6clean-patch.zip
+de665927578cfebfc021eaca7c658927ed35c330e0805e03cbf277647a35c3ea  Zeldas-Adventure-zh-CN-edge38-patch.zip

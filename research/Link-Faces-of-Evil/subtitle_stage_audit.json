@@ -1,0 +1,24 @@
+{
+  "game": "link",
+  "sha256": "5d31b85743a9c37925053570f17301787c37009f811ded08f3315d2b3275e38b",
+  "sectors": 255774,
+  "original_audio_sectors": 55864,
+  "candidate_audio_sha256": "6f8e1c4f34e3edf52edfb6f6e8693a47a60b02b7c0d91d94850b7fb2232ce6c0",
+  "expected_audio_sha256": "6f8e1c4f34e3edf52edfb6f6e8693a47a60b02b7c0d91d94850b7fb2232ce6c0",
+  "bad_audio_sectors": [],
+  "bad_header_sectors_vs_zh_baseline": [],
+  "invalid_changed_sectors": [],
+  "changed_sectors": 8543,
+  "form_counts": {
+    "form1": 8543
+  },
+  "modified_files": {
+    "cdi_link": 6,
+    "ldata.rtr": 3,
+    "ldata1.rtr": 3,
+    "lanim.rtr": 8528,
+    "ldata2.rtr": 3
+  },
+  "valid": true,
+  "candidate_version": "link_r6clean"
+}

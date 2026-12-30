@@ -1,0 +1,17 @@
+{
+  "unique_nonempty": 42,
+  "duration_range": [
+    0.10666666666666667,
+    0.96
+  ],
+  "spectral_categories": {
+    "tonal_or_synthetic": 14,
+    "broadband_impulsive_or_noise": 27,
+    "periodic_pulsed_effect": 1
+  },
+  "ASR_both_empty": 20,
+  "ASR_A_empty": 20,
+  "ASR_B_empty": 41,
+  "consistent_lexical_recognition": 0,
+  "reserved_ADPCM_unique": 2
+}

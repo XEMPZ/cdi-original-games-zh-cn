@@ -1,0 +1,50 @@
+{
+  "game": "hotel",
+  "valid": true,
+  "sectors": 156100,
+  "original_sha256": "31cf7c28f4e7e7dcf731633bfcb4a5ae9459794aecfcd3d765df66d2442722f9",
+  "target_sha256": "3719771c139688756a314143e83f3d3657d853accef7152cd43a9b34052675f6",
+  "original_header_sha256": "14327fba78c2a9205e24ffd2217c44563e8bd98d1a0922bd225c9e3628d8d879",
+  "target_header_sha256": "25606a388ec5ab6e073ddc82c46c44003dc9ee63628fece9b820233184f39456",
+  "header_changed_sectors": 3,
+  "header_byte_offsets": {
+    "18": 3,
+    "22": 3
+  },
+  "header_changed_lsn": [
+    2327,
+    2328,
+    2329
+  ],
+  "original_audio_sha256": "de5d142812555951d831549d28ed897e4012b44f3aa27d0cc3db73590cd71a99",
+  "target_audio_sha256": "de5d142812555951d831549d28ed897e4012b44f3aa27d0cc3db73590cd71a99",
+  "audio_sectors": 81703,
+  "bad_audio": [],
+  "changed_sectors": 2860,
+  "changed_forms": {
+    "form1": 25,
+    "form2": 2835
+  },
+  "changed_files": {
+    "<unmapped>": 1,
+    "L1_am.rtf": 118,
+    "L1_av.rtf": 120,
+    "L2_am.rtf": 266,
+    "L2_av.rtf": 140,
+    "L3_am.rtf": 192,
+    "L3_av.rtf": 140,
+    "L4_am.rtf": 167,
+    "L4_av.rtf": 122,
+    "L5_am.rtf": 186,
+    "L5_av.rtf": 140,
+    "L7_am.rtf": 152,
+    "L7_av.rtf": 122,
+    "L8_am.rtf": 155,
+    "L8_av.rtf": 210,
+    "cdi_hotel": 18,
+    "exit.rtf": 184,
+    "intro.rtf": 421,
+    "intro_sub.rtf": 6
+  },
+  "bad_integrity": []
+}

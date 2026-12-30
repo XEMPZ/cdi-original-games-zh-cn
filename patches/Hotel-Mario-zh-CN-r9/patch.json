@@ -1,0 +1,13 @@
+{
+  "game": "hotel",
+  "version": "r9",
+  "source_size": 367147200,
+  "source_sha256": "31cf7c28f4e7e7dcf731633bfcb4a5ae9459794aecfcd3d765df66d2442722f9",
+  "target_size": 367147200,
+  "target_sha256": "3719771c139688756a314143e83f3d3657d853accef7152cd43a9b34052675f6",
+  "patch_filename": "Hotel-Mario-zh-CN-r9.xdelta",
+  "patch_sha256": "cb74430e26fb2032d9532d208242022cd25622892a03408694ac3c8aaa6bdc5e",
+  "cue_filename": "Hotel-Mario-zh-CN-r9.cue",
+  "cue_sha256": "80f2bf27414bb3cc576dc8e9363317bd1645c1b87bc556153cbd9b0b50102123",
+  "bin_filename": "Hotel-Mario-zh-CN-r9.bin"
+}

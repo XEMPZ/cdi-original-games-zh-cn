@@ -1,0 +1,27 @@
+{
+  "movie": [
+    {
+      "tag": "semantic_op",
+      "hashEqual": {
+        "band.raw": true,
+        "frame.csv": true,
+        "live2488496.bin": true,
+        "captions.csv": true
+      },
+      "headDiff": 0,
+      "rows": 6450
+    },
+    {
+      "tag": "semantic_tut",
+      "hashEqual": {
+        "band.raw": true,
+        "frame.csv": true,
+        "live2488496.bin": true,
+        "captions.csv": true
+      },
+      "headDiff": 0,
+      "rows": 17050
+    }
+  ],
+  "sha": "4a2f42f9099e25405f138b0413ae656f43d2cc42b658e67bcf658bf94c363862"
+}

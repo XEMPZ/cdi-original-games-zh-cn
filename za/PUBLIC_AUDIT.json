@@ -1,0 +1,59 @@
+{
+  "valid": true,
+  "release": "edge38",
+  "target_sha": "4a2f42f9099e25405f138b0413ae656f43d2cc42b658e67bcf658bf94c363862",
+  "content_files": 48,
+  "content_bytes": 655890,
+  "directory_counts_and_bytes": {
+    "docs": [
+      1,
+      9994
+    ],
+    "evidence": [
+      1,
+      1253
+    ],
+    "guides": [
+      1,
+      17768
+    ],
+    "(root)": [
+      3,
+      7875
+    ],
+    "research": [
+      37,
+      606351
+    ],
+    "third_party": [
+      1,
+      1053
+    ],
+    "tools": [
+      4,
+      11596
+    ]
+  },
+  "runtime_verified": {
+    "entries": 430,
+    "events": 885,
+    "target1x_entries": 53,
+    "target1x_events": 112,
+    "movie_head_pairs": 23500
+  },
+  "checks": [
+    "text-only extension whitelist",
+    "UTF-8 text/no NUL or original media",
+    "no embedded or external protected media in guide",
+    "no dialogue/transcript/private path or token fields",
+    "no original ROM/BIOS/audio/video/fonts/models/screenshots",
+    "final candidate and source independent disc integrity",
+    "semantic/table and runtime numeric evidence consistent",
+    "manifest lists all content plus audit"
+  ],
+  "limits": [
+    "15 difficult foreign-language event uncertainties/13 unique clips",
+    "10 non-captioned entries are non-confirmed dialogue, not full human listening check",
+    "no claim physical CD-i certification or full natural playthrough"
+  ]
+}

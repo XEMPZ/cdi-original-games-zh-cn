@@ -1,0 +1,19 @@
+{
+  "valid": true,
+  "edits": 5,
+  "changed_sectors": [
+    2304,
+    2306,
+    2310,
+    2311,
+    2335
+  ],
+  "new_table_sha256": "7a7b01a10b19fb19c2e4ffac6435e9389e5029bfde3578c4ded2253717840e9c",
+  "events": 885,
+  "unchanged_atlas_movie_timing": true,
+  "wrote": false,
+  "source_sha256": "bc338129ace099d42d8c87e47ff8c2023bc15cf6f537c95719c6a384e30117dd",
+  "expected_target_sha256": "4a2f42f9099e25405f138b0413ae656f43d2cc42b658e67bcf658bf94c363862",
+  "edge38_expected_table_exact": true,
+  "recipe_not_distributed": true
+}

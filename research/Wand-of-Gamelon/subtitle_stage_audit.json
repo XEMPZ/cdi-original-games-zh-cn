@@ -1,0 +1,24 @@
+{
+  "game": "wand",
+  "sha256": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+  "sectors": 265512,
+  "original_audio_sectors": 57330,
+  "candidate_audio_sha256": "a06c823ff36e30073d2d2dd33beadce04bc0e264ca4675d243896b474ebee274",
+  "expected_audio_sha256": "a06c823ff36e30073d2d2dd33beadce04bc0e264ca4675d243896b474ebee274",
+  "bad_audio_sectors": [],
+  "bad_header_sectors_vs_zh_baseline": [],
+  "invalid_changed_sectors": [],
+  "changed_sectors": 8133,
+  "form_counts": {
+    "form1": 8133
+  },
+  "modified_files": {
+    "cdi_zelda": 6,
+    "zdata.rtr": 3,
+    "zdata1.rtr": 3,
+    "zanim.rtr": 8118,
+    "zdata2.rtr": 3
+  },
+  "valid": true,
+  "candidate_version": "wand_r6clean"
+}

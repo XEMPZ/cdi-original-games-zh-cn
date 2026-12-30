@@ -1,0 +1,1580 @@
+[
+  {
+    "game": "wand",
+    "cs": 2,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 8.106666666666667,
+    "first": 144631,
+    "last": 145223,
+    "trace_frames": 760,
+    "capture_frames": 76,
+    "hit_frames": 406,
+    "hit_span": [
+      63,
+      468
+    ],
+    "seen_lsn_span": [
+      144631,
+      145239
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.897,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 3,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 7.466666666666667,
+    "first": 146131,
+    "last": 146675,
+    "trace_frames": 728,
+    "capture_frames": 72,
+    "hit_frames": 374,
+    "hit_span": [
+      63,
+      436
+    ],
+    "seen_lsn_span": [
+      146131,
+      146691
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.196,
+    "speed": "99.56",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 4,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.973333333333334,
+    "first": 147631,
+    "last": 148063,
+    "trace_frames": 653,
+    "capture_frames": 65,
+    "hit_frames": 300,
+    "hit_span": [
+      63,
+      362
+    ],
+    "seen_lsn_span": [
+      147631,
+      148079
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.683,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 5,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.973333333333334,
+    "first": 149131,
+    "last": 149563,
+    "trace_frames": 653,
+    "capture_frames": 65,
+    "hit_frames": 300,
+    "hit_span": [
+      63,
+      362
+    ],
+    "seen_lsn_span": [
+      149131,
+      149579
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.648,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 6,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 10.453333333333333,
+    "first": 150631,
+    "last": 151399,
+    "trace_frames": 877,
+    "capture_frames": 87,
+    "hit_frames": 530,
+    "hit_span": [
+      63,
+      592
+    ],
+    "seen_lsn_span": [
+      150631,
+      151400
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 19.019,
+    "speed": "100.00",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 7,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 14.08,
+    "first": 152131,
+    "last": 153171,
+    "trace_frames": 1058,
+    "capture_frames": 105,
+    "hit_frames": 705,
+    "hit_span": [
+      63,
+      767
+    ],
+    "seen_lsn_span": [
+      152131,
+      153187
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 21.842,
+    "speed": "100.02",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 8,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 8.746666666666666,
+    "first": 153631,
+    "last": 154271,
+    "trace_frames": 792,
+    "capture_frames": 79,
+    "hit_frames": 438,
+    "hit_span": [
+      63,
+      500
+    ],
+    "seen_lsn_span": [
+      153631,
+      154287
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 18.42,
+    "speed": "98.93",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 9,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 6.4,
+    "first": 155131,
+    "last": 155595,
+    "trace_frames": 674,
+    "capture_frames": 67,
+    "hit_frames": 321,
+    "hit_span": [
+      63,
+      383
+    ],
+    "seen_lsn_span": [
+      155131,
+      155611
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 14.03,
+    "speed": "99.90",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 10,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 7.253333333333333,
+    "first": 156631,
+    "last": 157159,
+    "trace_frames": 717,
+    "capture_frames": 71,
+    "hit_frames": 364,
+    "hit_span": [
+      63,
+      426
+    ],
+    "seen_lsn_span": [
+      156631,
+      157175
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 14.936,
+    "speed": "100.00",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 11,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 11.093333333333334,
+    "first": 158131,
+    "last": 158947,
+    "trace_frames": 909,
+    "capture_frames": 90,
+    "hit_frames": 556,
+    "hit_span": [
+      63,
+      618
+    ],
+    "seen_lsn_span": [
+      158131,
+      158963
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 21.494,
+    "speed": "99.86",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 12,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 10.88,
+    "first": 159631,
+    "last": 160431,
+    "trace_frames": 899,
+    "capture_frames": 89,
+    "hit_frames": 545,
+    "hit_span": [
+      63,
+      607
+    ],
+    "seen_lsn_span": [
+      159631,
+      160447
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 18.55,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 13,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 9.386666666666667,
+    "first": 161131,
+    "last": 161819,
+    "trace_frames": 824,
+    "capture_frames": 82,
+    "hit_frames": 470,
+    "hit_span": [
+      63,
+      532
+    ],
+    "seen_lsn_span": [
+      161131,
+      161835
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 17.052,
+    "speed": "100.00",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 14,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 9.813333333333333,
+    "first": 162631,
+    "last": 163351,
+    "trace_frames": 845,
+    "capture_frames": 84,
+    "hit_frames": 492,
+    "hit_span": [
+      63,
+      554
+    ],
+    "seen_lsn_span": [
+      162631,
+      163367
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 17.46,
+    "speed": "99.72",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 15,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 6.4,
+    "first": 164131,
+    "last": 164595,
+    "trace_frames": 674,
+    "capture_frames": 67,
+    "hit_frames": 321,
+    "hit_span": [
+      63,
+      383
+    ],
+    "seen_lsn_span": [
+      164131,
+      164611
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 14.034,
+    "speed": "99.89",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 16,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 11.946666666666667,
+    "first": 165631,
+    "last": 166511,
+    "trace_frames": 952,
+    "capture_frames": 95,
+    "hit_frames": 598,
+    "hit_span": [
+      63,
+      660
+    ],
+    "seen_lsn_span": [
+      165631,
+      166527
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 19.621,
+    "speed": "100.00",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 17,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 9.386666666666667,
+    "first": 167131,
+    "last": 167819,
+    "trace_frames": 824,
+    "capture_frames": 82,
+    "hit_frames": 470,
+    "hit_span": [
+      63,
+      532
+    ],
+    "seen_lsn_span": [
+      167131,
+      167835
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 17.028,
+    "speed": "100.00",
+    "expected_text": 5,
+    "matched_text": 5,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 18,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.333333333333333,
+    "first": 168631,
+    "last": 169015,
+    "trace_frames": 621,
+    "capture_frames": 62,
+    "hit_frames": 268,
+    "hit_span": [
+      63,
+      330
+    ],
+    "seen_lsn_span": [
+      168631,
+      169031
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.0,
+    "speed": "100.01",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 19,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 13.013333333333334,
+    "first": 170131,
+    "last": 171091,
+    "trace_frames": 1005,
+    "capture_frames": 100,
+    "hit_frames": 652,
+    "hit_span": [
+      63,
+      714
+    ],
+    "seen_lsn_span": [
+      170131,
+      171107
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 20.68,
+    "speed": "100.00",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 20,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 11.093333333333334,
+    "first": 171631,
+    "last": 172447,
+    "trace_frames": 909,
+    "capture_frames": 90,
+    "hit_frames": 556,
+    "hit_span": [
+      63,
+      618
+    ],
+    "seen_lsn_span": [
+      171631,
+      172463
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 18.759,
+    "speed": "99.83",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 21,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 6.826666666666667,
+    "first": 173131,
+    "last": 173627,
+    "trace_frames": 696,
+    "capture_frames": 69,
+    "hit_frames": 342,
+    "hit_span": [
+      63,
+      404
+    ],
+    "seen_lsn_span": [
+      173131,
+      173643
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 14.541,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 22,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 8.106666666666667,
+    "first": 174631,
+    "last": 175223,
+    "trace_frames": 760,
+    "capture_frames": 76,
+    "hit_frames": 406,
+    "hit_span": [
+      63,
+      468
+    ],
+    "seen_lsn_span": [
+      174631,
+      175239
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.852,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 23,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.546666666666667,
+    "first": 176131,
+    "last": 176531,
+    "trace_frames": 632,
+    "capture_frames": 63,
+    "hit_frames": 278,
+    "hit_span": [
+      63,
+      340
+    ],
+    "seen_lsn_span": [
+      176131,
+      176547
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.258,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 24,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 7.8933333333333335,
+    "first": 177631,
+    "last": 178207,
+    "trace_frames": 749,
+    "capture_frames": 74,
+    "hit_frames": 396,
+    "hit_span": [
+      63,
+      458
+    ],
+    "seen_lsn_span": [
+      177631,
+      178223
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.576,
+    "speed": "100.00",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 25,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 15.146666666666667,
+    "first": 179131,
+    "last": 180251,
+    "trace_frames": 1112,
+    "capture_frames": 111,
+    "hit_frames": 764,
+    "hit_span": [
+      63,
+      826
+    ],
+    "seen_lsn_span": [
+      179131,
+      180251
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 22.818,
+    "speed": "100.00",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 26,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 7.8933333333333335,
+    "first": 180631,
+    "last": 181207,
+    "trace_frames": 749,
+    "capture_frames": 74,
+    "hit_frames": 396,
+    "hit_span": [
+      63,
+      458
+    ],
+    "seen_lsn_span": [
+      180631,
+      181223
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.586,
+    "speed": "100.00",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 27,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 7.466666666666667,
+    "first": 182131,
+    "last": 182675,
+    "trace_frames": 728,
+    "capture_frames": 72,
+    "hit_frames": 374,
+    "hit_span": [
+      63,
+      436
+    ],
+    "seen_lsn_span": [
+      182131,
+      182691
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.145,
+    "speed": "99.65",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 28,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 7.466666666666667,
+    "first": 183631,
+    "last": 184175,
+    "trace_frames": 728,
+    "capture_frames": 72,
+    "hit_frames": 374,
+    "hit_span": [
+      63,
+      436
+    ],
+    "seen_lsn_span": [
+      183631,
+      184191
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.124,
+    "speed": "99.66",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 29,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 8.746666666666666,
+    "first": 185131,
+    "last": 185771,
+    "trace_frames": 792,
+    "capture_frames": 79,
+    "hit_frames": 438,
+    "hit_span": [
+      63,
+      500
+    ],
+    "seen_lsn_span": [
+      185131,
+      185787
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 16.447,
+    "speed": "99.62",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 30,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 9.6,
+    "first": 186631,
+    "last": 187335,
+    "trace_frames": 835,
+    "capture_frames": 83,
+    "hit_frames": 481,
+    "hit_span": [
+      63,
+      543
+    ],
+    "seen_lsn_span": [
+      186631,
+      187351
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 18.502,
+    "speed": "99.98",
+    "expected_text": 5,
+    "matched_text": 5,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 31,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 12.16,
+    "first": 188131,
+    "last": 189027,
+    "trace_frames": 962,
+    "capture_frames": 96,
+    "hit_frames": 625,
+    "hit_span": [
+      63,
+      687
+    ],
+    "seen_lsn_span": [
+      188131,
+      189041
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 19.876,
+    "speed": "99.57",
+    "expected_text": 3,
+    "matched_text": 3,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 32,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 6.4,
+    "first": 189631,
+    "last": 190095,
+    "trace_frames": 674,
+    "capture_frames": 67,
+    "hit_frames": 326,
+    "hit_span": [
+      63,
+      388
+    ],
+    "seen_lsn_span": [
+      189631,
+      190095
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 14.158,
+    "speed": "99.85",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 33,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 11.52,
+    "first": 191131,
+    "last": 191979,
+    "trace_frames": 930,
+    "capture_frames": 93,
+    "hit_frames": 577,
+    "hit_span": [
+      63,
+      639
+    ],
+    "seen_lsn_span": [
+      191131,
+      191995
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 19.297,
+    "speed": "100.00",
+    "expected_text": 5,
+    "matched_text": 5,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 34,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 11.306666666666667,
+    "first": 192631,
+    "last": 193463,
+    "trace_frames": 920,
+    "capture_frames": 92,
+    "hit_frames": 566,
+    "hit_span": [
+      63,
+      628
+    ],
+    "seen_lsn_span": [
+      192631,
+      193479
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 19.03,
+    "speed": "100.00",
+    "expected_text": 5,
+    "matched_text": 5,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 35,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 10.24,
+    "first": 194131,
+    "last": 194883,
+    "trace_frames": 867,
+    "capture_frames": 86,
+    "hit_frames": 513,
+    "hit_span": [
+      63,
+      575
+    ],
+    "seen_lsn_span": [
+      194131,
+      194899
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 17.921,
+    "speed": "100.00",
+    "expected_text": 7,
+    "matched_text": 7,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 36,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 6.4,
+    "first": 195631,
+    "last": 196095,
+    "trace_frames": 674,
+    "capture_frames": 67,
+    "hit_frames": 321,
+    "hit_span": [
+      63,
+      383
+    ],
+    "seen_lsn_span": [
+      195631,
+      196111
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 14.071,
+    "speed": "99.85",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 37,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 6.1866666666666665,
+    "first": 197131,
+    "last": 197579,
+    "trace_frames": 664,
+    "capture_frames": 66,
+    "hit_frames": 310,
+    "hit_span": [
+      63,
+      372
+    ],
+    "seen_lsn_span": [
+      197131,
+      197595
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.918,
+    "speed": "100.01",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 38,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 12.373333333333333,
+    "first": 198631,
+    "last": 199543,
+    "trace_frames": 973,
+    "capture_frames": 97,
+    "hit_frames": 620,
+    "hit_span": [
+      63,
+      682
+    ],
+    "seen_lsn_span": [
+      198631,
+      199559
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 20.087,
+    "speed": "99.88",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 39,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 13.013333333333334,
+    "first": 200131,
+    "last": 201091,
+    "trace_frames": 1005,
+    "capture_frames": 100,
+    "hit_frames": 652,
+    "hit_span": [
+      63,
+      714
+    ],
+    "seen_lsn_span": [
+      200131,
+      201107
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 20.692,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 40,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.333333333333333,
+    "first": 201631,
+    "last": 202015,
+    "trace_frames": 621,
+    "capture_frames": 62,
+    "hit_frames": 268,
+    "hit_span": [
+      63,
+      330
+    ],
+    "seen_lsn_span": [
+      201631,
+      202031
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.026,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 41,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 8.32,
+    "first": 203131,
+    "last": 203739,
+    "trace_frames": 770,
+    "capture_frames": 77,
+    "hit_frames": 417,
+    "hit_span": [
+      63,
+      479
+    ],
+    "seen_lsn_span": [
+      203131,
+      203755
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 16.045,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 42,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 9.173333333333334,
+    "first": 204631,
+    "last": 205303,
+    "trace_frames": 813,
+    "capture_frames": 81,
+    "hit_frames": 460,
+    "hit_span": [
+      63,
+      522
+    ],
+    "seen_lsn_span": [
+      204631,
+      205319
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 16.875,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 43,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 8.106666666666667,
+    "first": 206131,
+    "last": 206723,
+    "trace_frames": 760,
+    "capture_frames": 76,
+    "hit_frames": 416,
+    "hit_span": [
+      63,
+      478
+    ],
+    "seen_lsn_span": [
+      206131,
+      206728
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 15.829,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 44,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 10.666666666666666,
+    "first": 207631,
+    "last": 208415,
+    "trace_frames": 888,
+    "capture_frames": 88,
+    "hit_frames": 544,
+    "hit_span": [
+      63,
+      606
+    ],
+    "seen_lsn_span": [
+      207631,
+      208422
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 20.47,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 45,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 11.093333333333334,
+    "first": 209131,
+    "last": 209947,
+    "trace_frames": 909,
+    "capture_frames": 90,
+    "hit_frames": 556,
+    "hit_span": [
+      63,
+      618
+    ],
+    "seen_lsn_span": [
+      209131,
+      209963
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 18.76,
+    "speed": "99.81",
+    "expected_text": 4,
+    "matched_text": 4,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 46,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.546666666666667,
+    "first": 210631,
+    "last": 211031,
+    "trace_frames": 632,
+    "capture_frames": 63,
+    "hit_frames": 278,
+    "hit_span": [
+      63,
+      340
+    ],
+    "seen_lsn_span": [
+      210631,
+      211047
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.264,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 47,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 5.973333333333334,
+    "first": 212131,
+    "last": 212563,
+    "trace_frames": 653,
+    "capture_frames": 65,
+    "hit_frames": 300,
+    "hit_span": [
+      63,
+      362
+    ],
+    "seen_lsn_span": [
+      212131,
+      212579
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 13.705,
+    "speed": "100.00",
+    "expected_text": 2,
+    "matched_text": 2,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 48,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 3.2,
+    "first": 213631,
+    "last": 213855,
+    "trace_frames": 514,
+    "capture_frames": 51,
+    "hit_frames": 161,
+    "hit_span": [
+      63,
+      223
+    ],
+    "seen_lsn_span": [
+      213631,
+      213871
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 10.907,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 49,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 2.56,
+    "first": 215131,
+    "last": 215307,
+    "trace_frames": 482,
+    "capture_frames": 48,
+    "hit_frames": 129,
+    "hit_span": [
+      63,
+      191
+    ],
+    "seen_lsn_span": [
+      215131,
+      215323
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 10.272,
+    "speed": "100.00",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 50,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 4.48,
+    "first": 216631,
+    "last": 216951,
+    "trace_frames": 578,
+    "capture_frames": 57,
+    "hit_frames": 232,
+    "hit_span": [
+      63,
+      294
+    ],
+    "seen_lsn_span": [
+      216631,
+      216952
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 12.165,
+    "speed": "99.96",
+    "expected_text": 1,
+    "matched_text": 1,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 51,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 67.2,
+    "first": 218131,
+    "last": 223155,
+    "trace_frames": 3714,
+    "capture_frames": 371,
+    "hit_frames": 310,
+    "hit_span": [
+      63,
+      372
+    ],
+    "seen_lsn_span": [
+      218131,
+      218571
+    ],
+    "source_tail_read": false,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 74.905,
+    "speed": "99.93",
+    "expected_text": 19,
+    "matched_text": 2,
+    "unmatched": [
+      "wand236",
+      "wand237",
+      "wand238",
+      "wand239",
+      "wand240",
+      "wand241",
+      "wand242",
+      "wand243",
+      "wand244",
+      "wand245",
+      "wand246",
+      "wand247",
+      "wand248",
+      "wand249",
+      "wand250",
+      "wand251",
+      "wand252"
+    ]
+  },
+  {
+    "game": "wand",
+    "cs": 55,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 36.693333333333335,
+    "first": 224131,
+    "last": 226867,
+    "trace_frames": 2189,
+    "capture_frames": 218,
+    "hit_frames": 1849,
+    "hit_span": [
+      122,
+      1970
+    ],
+    "seen_lsn_span": [
+      224131,
+      226867
+    ],
+    "source_tail_read": true,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 45.921,
+    "speed": "100.00",
+    "expected_text": 15,
+    "matched_text": 15,
+    "unmatched": []
+  },
+  {
+    "game": "wand",
+    "cs": 60,
+    "disc_sha": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+    "debug": true,
+    "seed": "r6seedwg1",
+    "duration": 10.026666666666667,
+    "first": 231631,
+    "last": 232367,
+    "trace_frames": 856,
+    "capture_frames": 85,
+    "hit_frames": 168,
+    "hit_span": [
+      63,
+      230
+    ],
+    "seen_lsn_span": [
+      231631,
+      231856
+    ],
+    "source_tail_read": false,
+    "start_read": true,
+    "exited": true,
+    "throttle": true,
+    "wall_seconds": 19.315,
+    "speed": "99.67",
+    "expected_text": 0,
+    "matched_text": 0,
+    "unmatched": []
+  }
+]

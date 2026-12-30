@@ -1,0 +1,57 @@
+[
+  {
+    "id": "hotel14a",
+    "eligible": 24,
+    "burn": 23,
+    "failed": 1,
+    "slot_span": 2.32,
+    "missing": [
+      {
+        "LSN": 34512,
+        "duration_est": 0.09333
+      }
+    ],
+    "gap_total": 0.09333
+  },
+  {
+    "id": "hotel34",
+    "eligible": 28,
+    "burn": 26,
+    "failed": 2,
+    "slot_span": 2.707,
+    "missing": [
+      {
+        "LSN": 85732,
+        "duration_est": 0.09333
+      },
+      {
+        "LSN": 85739,
+        "duration_est": 0.09333
+      }
+    ],
+    "gap_total": 0.18666
+  },
+  {
+    "id": "hotel42",
+    "eligible": 25,
+    "burn": 24,
+    "failed": 1,
+    "slot_span": 2.44,
+    "missing": [
+      {
+        "LSN": 103056,
+        "duration_est": 0.08
+      }
+    ],
+    "gap_total": 0.08
+  },
+  {
+    "id": "hotel56",
+    "eligible": 21,
+    "burn": 21,
+    "failed": 0,
+    "slot_span": 2.493,
+    "missing": [],
+    "gap_total": 0
+  }
+]

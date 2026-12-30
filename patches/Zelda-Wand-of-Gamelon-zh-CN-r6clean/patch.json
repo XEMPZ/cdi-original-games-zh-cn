@@ -1,0 +1,13 @@
+{
+  "game": "wand",
+  "version": "r6clean",
+  "source_size": 624484224,
+  "source_sha256": "7def89c471cba53e4f2c40ce9b8685d6dde5a842bba2f7016484c204d1bf7600",
+  "target_size": 624484224,
+  "target_sha256": "911deb6dc8689f1e1fca41af559f5aa24792b90bdb58096daa3dfc5df1cb34da",
+  "patch_filename": "Zelda-Wand-of-Gamelon-zh-CN-r6clean.xdelta",
+  "patch_sha256": "607efb373f0078ab63c2f9dde263a89df8771361c38ad8dde6ec22195abdc16d",
+  "cue_filename": "Zelda-Wand-of-Gamelon-zh-CN-r6clean.cue",
+  "cue_sha256": "8ec0c5b2bf9f76327f68c26294b430d253e9a1c6545846a61a21ec28207eefd4",
+  "bin_filename": "Zelda-Wand-of-Gamelon-zh-CN-r6clean.bin"
+}

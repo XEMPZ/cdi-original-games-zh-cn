@@ -1,0 +1,40 @@
+{
+  "expected": 165,
+  "dynamic_matched": 165,
+  "unmatched": [],
+  "debug_groups_processed": 52,
+  "debug_groups_tail_read": 50,
+  "debug_groups_exited": 52,
+  "natural": [
+    {
+      "tag": "dotwfullintro",
+      "matched": 19,
+      "source_span": [
+        218131,
+        223155
+      ],
+      "read_span": [
+        4127,
+        7862
+      ]
+    },
+    {
+      "tag": "qa_wand_local/runs/wpoor",
+      "matched": 2,
+      "source_span": [
+        146131,
+        146675
+      ],
+      "read_span": [
+        159,
+        532
+      ]
+    }
+  ],
+  "minimum_static_ratio": 0.931,
+  "maximum_static_cps": 7.43,
+  "matched_by": {
+    "debug": 144,
+    "natural": 21
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "expected": 149,
+  "dynamic_matched": 149,
+  "unmatched": [],
+  "debug_groups_processed": 54,
+  "debug_groups_tail_read": 52,
+  "debug_groups_exited": 54,
+  "natural": [
+    {
+      "tag": "dotlfullintro",
+      "matched": 15,
+      "source_span": [
+        212865,
+        217089
+      ],
+      "read_span": [
+        4112,
+        6939
+      ]
+    },
+    {
+      "tag": "qa_save_route/link/runs/ldtalkfull",
+      "matched": 2,
+      "source_span": [
+        143865,
+        144553
+      ],
+      "read_span": [
+        609,
+        1078
+      ]
+    }
+  ],
+  "minimum_static_ratio": 0.906,
+  "maximum_static_cps": 6.91,
+  "matched_by": {
+    "debug": 132,
+    "natural": 17
+  }
+}

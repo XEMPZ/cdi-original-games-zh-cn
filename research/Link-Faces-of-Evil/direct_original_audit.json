@@ -1,0 +1,29 @@
+{
+  "game": "link",
+  "valid": true,
+  "sectors": 255774,
+  "original_sha256": "3b03f3ba79ffb43e3c11f6a362142fe66b28df9a3b57888120c4e25e4197f78b",
+  "target_sha256": "5d31b85743a9c37925053570f17301787c37009f811ded08f3315d2b3275e38b",
+  "original_header_sha256": "70bca7335207362f1ea37684d17eb0f551f2414650b9dabe2e5b812d96588998",
+  "target_header_sha256": "70bca7335207362f1ea37684d17eb0f551f2414650b9dabe2e5b812d96588998",
+  "header_changed_sectors": 0,
+  "header_byte_offsets": {},
+  "header_changed_lsn": [],
+  "original_audio_sha256": "6f8e1c4f34e3edf52edfb6f6e8693a47a60b02b7c0d91d94850b7fb2232ce6c0",
+  "target_audio_sha256": "6f8e1c4f34e3edf52edfb6f6e8693a47a60b02b7c0d91d94850b7fb2232ce6c0",
+  "audio_sectors": 55864,
+  "bad_audio": [],
+  "changed_sectors": 8677,
+  "changed_forms": {
+    "form1": 8554,
+    "form2": 123
+  },
+  "changed_files": {
+    "cdi_link": 11,
+    "lanim.rtr": 8537,
+    "ldata.rtr": 43,
+    "ldata1.rtr": 43,
+    "ldata2.rtr": 43
+  },
+  "bad_integrity": []
+}

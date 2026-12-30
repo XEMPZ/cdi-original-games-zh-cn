@@ -1,0 +1,9 @@
+{
+  "game": "hotel",
+  "original_sha256": "31cf7c28f4e7e7dcf731633bfcb4a5ae9459794aecfcd3d765df66d2442722f9",
+  "groups": 85,
+  "slot_count": 1360,
+  "unique_nonempty_samples": 42,
+  "errors": [],
+  "valid": true
+}

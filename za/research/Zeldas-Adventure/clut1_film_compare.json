@@ -1,0 +1,26 @@
+[
+  {
+    "tag": "clut1op",
+    "hashEqual": {
+      "band.raw": true,
+      "captions.csv": true,
+      "frame.csv": true,
+      "live13638656.bin": true,
+      "live2488496.bin": true
+    },
+    "headDiff": 0,
+    "rows": 6450
+  },
+  {
+    "tag": "clut1tut",
+    "hashEqual": {
+      "band.raw": true,
+      "captions.csv": true,
+      "frame.csv": true,
+      "live13638656.bin": true,
+      "live2488496.bin": true
+    },
+    "headDiff": 0,
+    "rows": 17050
+  }
+]

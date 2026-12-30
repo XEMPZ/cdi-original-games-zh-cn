@@ -1,0 +1,70 @@
+{
+  "hotel15": {
+    "tag": "eggH1",
+    "lsn_hits": 34,
+    "first": [
+      4490,
+      45587,
+      45586
+    ],
+    "last": [
+      4523,
+      45632,
+      45631
+    ],
+    "shots": 8,
+    "exit": 0,
+    "throttle": true
+  },
+  "hotel16": {
+    "tag": "eggH1",
+    "lsn_hits": 59,
+    "first": [
+      4769,
+      46000,
+      46005
+    ],
+    "last": [
+      4827,
+      46074,
+      46077
+    ],
+    "shots": 16,
+    "exit": 0,
+    "throttle": true
+  },
+  "hotel32": {
+    "tag": "eggH3",
+    "lsn_hits": 54,
+    "first": [
+      4480,
+      81311,
+      81312
+    ],
+    "last": [
+      4533,
+      81391,
+      81386
+    ],
+    "shots": 15,
+    "exit": 0,
+    "throttle": true
+  },
+  "hotel33": {
+    "tag": "eggH3",
+    "lsn_hits": 86,
+    "first": [
+      4724,
+      81673,
+      81678
+    ],
+    "last": [
+      4809,
+      81801,
+      81799
+    ],
+    "shots": 25,
+    "exit": 0,
+    "throttle": true
+  }
+}

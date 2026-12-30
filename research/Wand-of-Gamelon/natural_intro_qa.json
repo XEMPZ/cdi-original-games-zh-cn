@@ -1,0 +1,301 @@
+{
+  "game": "wand",
+  "cs": 51,
+  "tag": "dotwfullintro",
+  "source_span": [
+    218131,
+    223155
+  ],
+  "read_span": [
+    4127,
+    7862
+  ],
+  "matched": 19,
+  "rows": [
+    {
+      "id": "wand234",
+      "clip": 51,
+      "matched": 23,
+      "span": [
+        4140,
+        4320
+      ],
+      "best": 1.0,
+      "CDIC_hits": 189,
+      "CDIC_span": [
+        4128,
+        4316
+      ]
+    },
+    {
+      "id": "wand235",
+      "clip": 51,
+      "matched": 13,
+      "span": [
+        4330,
+        4430
+      ],
+      "best": 1.0,
+      "CDIC_hits": 104,
+      "CDIC_span": [
+        4322,
+        4425
+      ]
+    },
+    {
+      "id": "wand236",
+      "clip": 51,
+      "matched": 12,
+      "span": [
+        4440,
+        4540
+      ],
+      "best": 1.0,
+      "CDIC_hits": 115,
+      "CDIC_span": [
+        4431,
+        4545
+      ]
+    },
+    {
+      "id": "wand237",
+      "clip": 51,
+      "matched": 18,
+      "span": [
+        4550,
+        4690
+      ],
+      "best": 1.0,
+      "CDIC_hits": 144,
+      "CDIC_span": [
+        4546,
+        4689
+      ]
+    },
+    {
+      "id": "wand238",
+      "clip": 51,
+      "matched": 19,
+      "span": [
+        4700,
+        4850
+      ],
+      "best": 1.0,
+      "CDIC_hits": 155,
+      "CDIC_span": [
+        4695,
+        4849
+      ]
+    },
+    {
+      "id": "wand239",
+      "clip": 51,
+      "matched": 6,
+      "span": [
+        4860,
+        4900
+      ],
+      "best": 1.0,
+      "CDIC_hits": 50,
+      "CDIC_span": [
+        4854,
+        4903
+      ]
+    },
+    {
+      "id": "wand240",
+      "clip": 51,
+      "matched": 10,
+      "span": [
+        4920,
+        5000
+      ],
+      "best": 1.0,
+      "CDIC_hits": 90,
+      "CDIC_span": [
+        4909,
+        4998
+      ]
+    },
+    {
+      "id": "wand241",
+      "clip": 51,
+      "matched": 25,
+      "span": [
+        5010,
+        5210
+      ],
+      "best": 1.0,
+      "CDIC_hits": 204,
+      "CDIC_span": [
+        5004,
+        5207
+      ]
+    },
+    {
+      "id": "wand242",
+      "clip": 51,
+      "matched": 18,
+      "span": [
+        5220,
+        5360
+      ],
+      "best": 1.0,
+      "CDIC_hits": 150,
+      "CDIC_span": [
+        5212,
+        5361
+      ]
+    },
+    {
+      "id": "wand243",
+      "clip": 51,
+      "matched": 12,
+      "span": [
+        5380,
+        5470
+      ],
+      "best": 1.0,
+      "CDIC_hits": 105,
+      "CDIC_span": [
+        5367,
+        5471
+      ]
+    },
+    {
+      "id": "wand244",
+      "clip": 51,
+      "matched": 29,
+      "span": [
+        5480,
+        5720
+      ],
+      "best": 1.0,
+      "CDIC_hits": 249,
+      "CDIC_span": [
+        5472,
+        5720
+      ]
+    },
+    {
+      "id": "wand245",
+      "clip": 51,
+      "matched": 21,
+      "span": [
+        5940,
+        6110
+      ],
+      "best": 1.0,
+      "CDIC_hits": 180,
+      "CDIC_span": [
+        5934,
+        6113
+      ]
+    },
+    {
+      "id": "wand246",
+      "clip": 51,
+      "matched": 13,
+      "span": [
+        6120,
+        6220
+      ],
+      "best": 1.0,
+      "CDIC_hits": 104,
+      "CDIC_span": [
+        6114,
+        6217
+      ]
+    },
+    {
+      "id": "wand247",
+      "clip": 51,
+      "matched": 20,
+      "span": [
+        6230,
+        6390
+      ],
+      "best": 1.0,
+      "CDIC_hits": 165,
+      "CDIC_span": [
+        6223,
+        6387
+      ]
+    },
+    {
+      "id": "wand248",
+      "clip": 51,
+      "matched": 18,
+      "span": [
+        6400,
+        6550
+      ],
+      "best": 1.0,
+      "CDIC_hits": 155,
+      "CDIC_span": [
+        6392,
+        6546
+      ]
+    },
+    {
+      "id": "wand249",
+      "clip": 51,
+      "matched": 21,
+      "span": [
+        6560,
+        6720
+      ],
+      "best": 1.0,
+      "CDIC_hits": 170,
+      "CDIC_span": [
+        6552,
+        6721
+      ]
+    },
+    {
+      "id": "wand250",
+      "clip": 51,
+      "matched": 17,
+      "span": [
+        6940,
+        7080
+      ],
+      "best": 1.0,
+      "CDIC_hits": 145,
+      "CDIC_span": [
+        6935,
+        7079
+      ]
+    },
+    {
+      "id": "wand251",
+      "clip": 51,
+      "matched": 9,
+      "span": [
+        7090,
+        7160
+      ],
+      "best": 1.0,
+      "CDIC_hits": 81,
+      "CDIC_span": [
+        7079,
+        7159
+      ]
+    },
+    {
+      "id": "wand252",
+      "clip": 51,
+      "matched": 16,
+      "span": [
+        7170,
+        7290
+      ],
+      "best": 1.0,
+      "CDIC_hits": 125,
+      "CDIC_span": [
+        7164,
+        7288
+      ]
+    }
+  ]
+}

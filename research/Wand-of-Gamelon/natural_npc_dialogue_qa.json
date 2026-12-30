@@ -1,0 +1,46 @@
+{
+  "game": "wand",
+  "cs": 3,
+  "tag": "qa_wand_local/runs/wpoor",
+  "source_span": [
+    146131,
+    146675
+  ],
+  "read_span": [
+    159,
+    532
+  ],
+  "matched": 2,
+  "rows": [
+    {
+      "id": "wand9",
+      "clip": 3,
+      "matched": 18,
+      "span": [
+        170,
+        340
+      ],
+      "best": 1.0,
+      "CDIC_hits": 180,
+      "CDIC_span": [
+        159,
+        338
+      ]
+    },
+    {
+      "id": "wand10",
+      "clip": 3,
+      "matched": 17,
+      "span": [
+        350,
+        510
+      ],
+      "best": 1.0,
+      "CDIC_hits": 170,
+      "CDIC_span": [
+        343,
+        512
+      ]
+    }
+  ]
+}

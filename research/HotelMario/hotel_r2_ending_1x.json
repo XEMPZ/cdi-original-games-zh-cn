@@ -1,0 +1,39 @@
+{
+  "same_cd_frame_bytes": true,
+  "rows": 10575,
+  "ranges": {
+    "L8_closing": {
+      "hits": 0,
+      "first": [],
+      "last": []
+    },
+    "exit_first": {
+      "hits": 0,
+      "first": [],
+      "last": []
+    },
+    "exit_second": {
+      "hits": 1916,
+      "first": [
+        [
+          7964,
+          152469,
+          24566
+        ]
+      ],
+      "last": [
+        [
+          9879,
+          27384,
+          27400
+        ]
+      ]
+    }
+  },
+  "throttle": true,
+  "exit": 0,
+  "differences_fast_png": [],
+  "checks_pass": 10,
+  "checks_fail": 0,
+  "speed": "97.76"
+}

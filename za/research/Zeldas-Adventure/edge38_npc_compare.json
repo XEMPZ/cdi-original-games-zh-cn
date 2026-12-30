@@ -1,0 +1,280 @@
+{
+  "candidate": [
+    {
+      "frame": 5711,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 0,
+      "caption_present": false
+    },
+    {
+      "frame": 5731,
+      "active": 1,
+      "idx": 19,
+      "offset": 2316,
+      "tick": 24,
+      "caption_present": true,
+      "caption_ticks": [
+        15,
+        171
+      ],
+      "caption_chars": 7
+    },
+    {
+      "frame": 5833,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 176,
+      "caption_present": false
+    },
+    {
+      "frame": 5849,
+      "active": 1,
+      "idx": 19,
+      "offset": 2336,
+      "tick": 200,
+      "caption_present": true,
+      "caption_ticks": [
+        200,
+        399
+      ],
+      "caption_chars": 14
+    },
+    {
+      "frame": 5982,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 400,
+      "caption_present": false
+    },
+    {
+      "frame": 6014,
+      "active": 1,
+      "idx": 19,
+      "offset": 2370,
+      "tick": 448,
+      "caption_present": true,
+      "caption_ticks": [
+        444,
+        646
+      ],
+      "caption_chars": 10
+    },
+    {
+      "frame": 6147,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 648,
+      "caption_present": false
+    },
+    {
+      "frame": 6196,
+      "active": 0,
+      "idx": 19,
+      "offset": 0,
+      "tick": 720,
+      "caption_present": false
+    },
+    {
+      "frame": 8453,
+      "active": 1,
+      "idx": 10,
+      "offset": 1696,
+      "tick": 0,
+      "caption_present": true,
+      "caption_ticks": [
+        0,
+        218
+      ],
+      "caption_chars": 22
+    },
+    {
+      "frame": 8607,
+      "active": 1,
+      "idx": 10,
+      "offset": 0,
+      "tick": 224,
+      "caption_present": false
+    },
+    {
+      "frame": 8617,
+      "active": 1,
+      "idx": 10,
+      "offset": 1746,
+      "tick": 240,
+      "caption_present": true,
+      "caption_ticks": [
+        234,
+        558
+      ],
+      "caption_chars": 26
+    },
+    {
+      "frame": 8831,
+      "active": 1,
+      "idx": 10,
+      "offset": 0,
+      "tick": 560,
+      "caption_present": false
+    },
+    {
+      "frame": 8856,
+      "active": 0,
+      "idx": 10,
+      "offset": 0,
+      "tick": 592,
+      "caption_present": false
+    }
+  ],
+  "edge35": [
+    {
+      "frame": 5711,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 0,
+      "caption_present": false
+    },
+    {
+      "frame": 5731,
+      "active": 1,
+      "idx": 19,
+      "offset": 2316,
+      "tick": 24,
+      "caption_present": true,
+      "caption_ticks": [
+        15,
+        171
+      ],
+      "caption_chars": 7
+    },
+    {
+      "frame": 5833,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 176,
+      "caption_present": false
+    },
+    {
+      "frame": 5849,
+      "active": 1,
+      "idx": 19,
+      "offset": 2336,
+      "tick": 200,
+      "caption_present": true,
+      "caption_ticks": [
+        200,
+        399
+      ],
+      "caption_chars": 14
+    },
+    {
+      "frame": 5982,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 400,
+      "caption_present": false
+    },
+    {
+      "frame": 6014,
+      "active": 1,
+      "idx": 19,
+      "offset": 2370,
+      "tick": 448,
+      "caption_present": true,
+      "caption_ticks": [
+        444,
+        646
+      ],
+      "caption_chars": 10
+    },
+    {
+      "frame": 6147,
+      "active": 1,
+      "idx": 19,
+      "offset": 0,
+      "tick": 648,
+      "caption_present": false
+    },
+    {
+      "frame": 6196,
+      "active": 0,
+      "idx": 19,
+      "offset": 0,
+      "tick": 720,
+      "caption_present": false
+    },
+    {
+      "frame": 8458,
+      "active": 1,
+      "idx": 10,
+      "offset": 1696,
+      "tick": 0,
+      "caption_present": true,
+      "caption_ticks": [
+        0,
+        218
+      ],
+      "caption_chars": 22
+    },
+    {
+      "frame": 8613,
+      "active": 1,
+      "idx": 10,
+      "offset": 0,
+      "tick": 224,
+      "caption_present": false
+    },
+    {
+      "frame": 8623,
+      "active": 1,
+      "idx": 10,
+      "offset": 1746,
+      "tick": 240,
+      "caption_present": true,
+      "caption_ticks": [
+        234,
+        558
+      ],
+      "caption_chars": 26
+    },
+    {
+      "frame": 8837,
+      "active": 1,
+      "idx": 10,
+      "offset": 0,
+      "tick": 560,
+      "caption_present": false
+    },
+    {
+      "frame": 8860,
+      "active": 0,
+      "idx": 10,
+      "offset": 0,
+      "tick": 592,
+      "caption_present": false
+    }
+  ],
+  "same_states_events_ticks_and_text": true,
+  "frame_delta": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -5,
+    -6,
+    -6,
+    -6,
+    -4
+  ]
+}

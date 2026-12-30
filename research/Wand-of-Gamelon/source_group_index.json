@@ -1,0 +1,608 @@
+{
+  "source": "7def89c471cba53e4f2c40ce9b8685d6dde5a842bba2f7016484c204d1bf7600",
+  "data_duplicates": {
+    "zdata.rtr": {
+      "count": 465,
+      "relative": "fa9a598c1fa613aeb909c3eea9703827ba1b47e2fb9285f38d8358f978288adc",
+      "xa_payload_and_subheader": "93c9e28e30fabcd24b2984a6f2ccc34fe796b214c5c967db8b31695d6c92b655"
+    },
+    "zdata1.rtr": {
+      "count": 465,
+      "relative": "fa9a598c1fa613aeb909c3eea9703827ba1b47e2fb9285f38d8358f978288adc",
+      "xa_payload_and_subheader": "93c9e28e30fabcd24b2984a6f2ccc34fe796b214c5c967db8b31695d6c92b655"
+    },
+    "zdata2.rtr": {
+      "count": 465,
+      "relative": "fa9a598c1fa613aeb909c3eea9703827ba1b47e2fb9285f38d8358f978288adc",
+      "xa_payload_and_subheader": "93c9e28e30fabcd24b2984a6f2ccc34fe796b214c5c967db8b31695d6c92b655"
+    }
+  },
+  "animation_XA04_groups": 52,
+  "animation_XA04_sectors": 2510,
+  "groups": {
+    "wand_2": {
+      "start": 144631,
+      "end": 145223,
+      "sectors": 38,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand5",
+        "wand6"
+      ]
+    },
+    "wand_3": {
+      "start": 146131,
+      "end": 146675,
+      "sectors": 35,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand9",
+        "wand10"
+      ]
+    },
+    "wand_4": {
+      "start": 147631,
+      "end": 148063,
+      "sectors": 28,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand13",
+        "wand14"
+      ]
+    },
+    "wand_5": {
+      "start": 149131,
+      "end": 149563,
+      "sectors": 28,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand17"
+      ]
+    },
+    "wand_6": {
+      "start": 150631,
+      "end": 151399,
+      "sectors": 49,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand20",
+        "wand21",
+        "wand22"
+      ]
+    },
+    "wand_7": {
+      "start": 152131,
+      "end": 153171,
+      "sectors": 66,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand25",
+        "wand26",
+        "wand27",
+        "wand28"
+      ]
+    },
+    "wand_8": {
+      "start": 153631,
+      "end": 154271,
+      "sectors": 41,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand31",
+        "wand32",
+        "wand33"
+      ]
+    },
+    "wand_9": {
+      "start": 155131,
+      "end": 155595,
+      "sectors": 30,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand36",
+        "wand37"
+      ]
+    },
+    "wand_10": {
+      "start": 156631,
+      "end": 157159,
+      "sectors": 34,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand40",
+        "wand41",
+        "wand42"
+      ]
+    },
+    "wand_11": {
+      "start": 158131,
+      "end": 158947,
+      "sectors": 52,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand45",
+        "wand46"
+      ]
+    },
+    "wand_12": {
+      "start": 159631,
+      "end": 160431,
+      "sectors": 51,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand49",
+        "wand50"
+      ]
+    },
+    "wand_13": {
+      "start": 161131,
+      "end": 161819,
+      "sectors": 44,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand53",
+        "wand54",
+        "wand55",
+        "wand56"
+      ]
+    },
+    "wand_14": {
+      "start": 162631,
+      "end": 163351,
+      "sectors": 46,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand59",
+        "wand60",
+        "wand61",
+        "wand62"
+      ]
+    },
+    "wand_15": {
+      "start": 164131,
+      "end": 164595,
+      "sectors": 30,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand65"
+      ]
+    },
+    "wand_16": {
+      "start": 165631,
+      "end": 166511,
+      "sectors": 56,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand68",
+        "wand69",
+        "wand70",
+        "wand71"
+      ]
+    },
+    "wand_17": {
+      "start": 167131,
+      "end": 167819,
+      "sectors": 44,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand74",
+        "wand75",
+        "wand76",
+        "wand77",
+        "wand78"
+      ]
+    },
+    "wand_18": {
+      "start": 168631,
+      "end": 169015,
+      "sectors": 25,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand81"
+      ]
+    },
+    "wand_19": {
+      "start": 170131,
+      "end": 171091,
+      "sectors": 61,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand84",
+        "wand85",
+        "wand86"
+      ]
+    },
+    "wand_20": {
+      "start": 171631,
+      "end": 172447,
+      "sectors": 52,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand89",
+        "wand90",
+        "wand91",
+        "wand92"
+      ]
+    },
+    "wand_21": {
+      "start": 173131,
+      "end": 173627,
+      "sectors": 32,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand95",
+        "wand96"
+      ]
+    },
+    "wand_22": {
+      "start": 174631,
+      "end": 175223,
+      "sectors": 38,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand99"
+      ]
+    },
+    "wand_23": {
+      "start": 176131,
+      "end": 176531,
+      "sectors": 26,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand102"
+      ]
+    },
+    "wand_24": {
+      "start": 177631,
+      "end": 178207,
+      "sectors": 37,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand105",
+        "wand106",
+        "wand107",
+        "wand108"
+      ]
+    },
+    "wand_25": {
+      "start": 179131,
+      "end": 180251,
+      "sectors": 71,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand111",
+        "wand112",
+        "wand113"
+      ]
+    },
+    "wand_26": {
+      "start": 180631,
+      "end": 181207,
+      "sectors": 37,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand116",
+        "wand117",
+        "wand118"
+      ]
+    },
+    "wand_27": {
+      "start": 182131,
+      "end": 182675,
+      "sectors": 35,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand121",
+        "wand122"
+      ]
+    },
+    "wand_28": {
+      "start": 183631,
+      "end": 184175,
+      "sectors": 35,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand125",
+        "wand126",
+        "wand127"
+      ]
+    },
+    "wand_29": {
+      "start": 185131,
+      "end": 185771,
+      "sectors": 41,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand130",
+        "wand131"
+      ]
+    },
+    "wand_30": {
+      "start": 186631,
+      "end": 187335,
+      "sectors": 45,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand134",
+        "wand135",
+        "wand136",
+        "wand137",
+        "wand138"
+      ]
+    },
+    "wand_31": {
+      "start": 188131,
+      "end": 189027,
+      "sectors": 57,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand141",
+        "wand142",
+        "wand143"
+      ]
+    },
+    "wand_32": {
+      "start": 189631,
+      "end": 190095,
+      "sectors": 30,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand146",
+        "wand147"
+      ]
+    },
+    "wand_33": {
+      "start": 191131,
+      "end": 191979,
+      "sectors": 54,
+      "ASR_segments": 5,
+      "ledger_ids": [
+        "wand150",
+        "wand151",
+        "wand152",
+        "wand153",
+        "wand154"
+      ]
+    },
+    "wand_34": {
+      "start": 192631,
+      "end": 193463,
+      "sectors": 53,
+      "ASR_segments": 6,
+      "ledger_ids": [
+        "wand157",
+        "wand158",
+        "wand159",
+        "wand160",
+        "wand161"
+      ]
+    },
+    "wand_35": {
+      "start": 194131,
+      "end": 194883,
+      "sectors": 48,
+      "ASR_segments": 5,
+      "ledger_ids": [
+        "wand164",
+        "wand165",
+        "wand166",
+        "wand167",
+        "wand168",
+        "wand169",
+        "wand170"
+      ]
+    },
+    "wand_36": {
+      "start": 195631,
+      "end": 196095,
+      "sectors": 30,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand173",
+        "wand174"
+      ]
+    },
+    "wand_37": {
+      "start": 197131,
+      "end": 197579,
+      "sectors": 29,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand177",
+        "wand178",
+        "wand179",
+        "wand180"
+      ]
+    },
+    "wand_38": {
+      "start": 198631,
+      "end": 199543,
+      "sectors": 58,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand183",
+        "wand184",
+        "wand185",
+        "wand186"
+      ]
+    },
+    "wand_39": {
+      "start": 200131,
+      "end": 201091,
+      "sectors": 61,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand189",
+        "wand190"
+      ]
+    },
+    "wand_40": {
+      "start": 201631,
+      "end": 202015,
+      "sectors": 25,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand193"
+      ]
+    },
+    "wand_41": {
+      "start": 203131,
+      "end": 203739,
+      "sectors": 39,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand196",
+        "wand197"
+      ]
+    },
+    "wand_42": {
+      "start": 204631,
+      "end": 205303,
+      "sectors": 43,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand200",
+        "wand201"
+      ]
+    },
+    "wand_43": {
+      "start": 206131,
+      "end": 206723,
+      "sectors": 38,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand204",
+        "wand205"
+      ]
+    },
+    "wand_44": {
+      "start": 207631,
+      "end": 208415,
+      "sectors": 50,
+      "ASR_segments": 3,
+      "ledger_ids": [
+        "wand208"
+      ]
+    },
+    "wand_45": {
+      "start": 209131,
+      "end": 209947,
+      "sectors": 52,
+      "ASR_segments": 4,
+      "ledger_ids": [
+        "wand211",
+        "wand212",
+        "wand213",
+        "wand214"
+      ]
+    },
+    "wand_46": {
+      "start": 210631,
+      "end": 211031,
+      "sectors": 26,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand217",
+        "wand218"
+      ]
+    },
+    "wand_47": {
+      "start": 212131,
+      "end": 212563,
+      "sectors": 28,
+      "ASR_segments": 2,
+      "ledger_ids": [
+        "wand221",
+        "wand222"
+      ]
+    },
+    "wand_48": {
+      "start": 213631,
+      "end": 213855,
+      "sectors": 15,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand225"
+      ]
+    },
+    "wand_49": {
+      "start": 215131,
+      "end": 215307,
+      "sectors": 12,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand228"
+      ]
+    },
+    "wand_50": {
+      "start": 216631,
+      "end": 216951,
+      "sectors": 21,
+      "ASR_segments": 1,
+      "ledger_ids": [
+        "wand231"
+      ]
+    },
+    "wand_51": {
+      "start": 218131,
+      "end": 223155,
+      "sectors": 315,
+      "ASR_segments": 20,
+      "ledger_ids": [
+        "wand234",
+        "wand235",
+        "wand236",
+        "wand237",
+        "wand238",
+        "wand239",
+        "wand240",
+        "wand241",
+        "wand242",
+        "wand243",
+        "wand244",
+        "wand245",
+        "wand246",
+        "wand247",
+        "wand248",
+        "wand249",
+        "wand250",
+        "wand251",
+        "wand252"
+      ]
+    },
+    "wand_55": {
+      "start": 224131,
+      "end": 226867,
+      "sectors": 172,
+      "ASR_segments": 13,
+      "ledger_ids": [
+        "wand255",
+        "wand256",
+        "wand257",
+        "wand258",
+        "wand259",
+        "wand260",
+        "wand261",
+        "wand262",
+        "wand263",
+        "wand264",
+        "wand265",
+        "wand266",
+        "wand267",
+        "wand268",
+        "wand269"
+      ]
+    },
+    "wand_60": {
+      "start": 231631,
+      "end": 232367,
+      "sectors": 47,
+      "ASR_segments": 0,
+      "ledger_ids": []
+    }
+  },
+  "groups_without_ledger": [
+    "wand_60"
+  ],
+  "ASR_note": "ASR original local speech only; non-speech exclusions not proof by listening. Existing corr=1.0 PCM waveform timing is authoritative over fuzzy ASR timestamps."
+}

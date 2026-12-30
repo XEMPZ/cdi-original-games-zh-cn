@@ -1,0 +1,13 @@
+{
+  "game": "za",
+  "version": "edge38",
+  "source_size": 517204800,
+  "source_sha256": "e085c631705160e36cff9ed0a0913c951c393341666879c587bd1d2cb0c8d238",
+  "target_size": 517204800,
+  "target_sha256": "4a2f42f9099e25405f138b0413ae656f43d2cc42b658e67bcf658bf94c363862",
+  "patch_filename": "Zeldas-Adventure-zh-CN-edge38.xdelta",
+  "patch_sha256": "4e25282e48fc06ff41e9ca93c9b38314f842bea21d03cbcf980112e583ec316b",
+  "cue_filename": "Zeldas-Adventure-zh-CN-edge38.cue",
+  "cue_sha256": "3b6cd1c73c53cbd5d6ba3b5155fdb76f3acd1eef2f2afbfb5832975bc0a1dbd0",
+  "bin_filename": "Zeldas-Adventure-zh-CN-edge38.bin"
+}
