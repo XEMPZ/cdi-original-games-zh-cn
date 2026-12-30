@@ -15,7 +15,7 @@
 
 ## 下载与安装
 
-从本仓库 [Releases](https://github.com/XEMPZ/cdi-original-games-zh-cn/releases/latest) 下载需要的 ZIP。每作 ZIP 内含从**对应原盘直接应用**的 xdelta3 差分、CUE 模板、原盘/目标/补丁 SHA-256 和便携应用脚本；不要求任何历史中文中间版本，不包含完整原盘或 BIOS。
+从本仓库 [Releases](https://github.com/XEMPZ/cdi-original-games-zh-cn/releases/tag/v1-experimental-r9-r6clean-edge38) 下载需要的 ZIP。每作 ZIP 内含从**对应原盘直接应用**的 xdelta3 差分、CUE 模板、原盘/目标/补丁 SHA-256 和便携应用脚本；不要求任何历史中文中间版本，不包含完整原盘或 BIOS。
 
 1. 自备与 `patch.json` 中 source SHA-256 完全匹配的合法原盘 BIN，必须是原始2352字节扇区的单轨镜像。
 2. 解压补丁 ZIP，安装 Python 3.10+ 及 PATH 中的 xdelta3，运行 `python apply_patch.py "original.bin" "新目录"`。只校验可加 `--verify`，脚本不会覆盖已有目录。
@@ -34,5 +34,6 @@
 ## 许可
 
 [MITNC-1.0](LICENSE) 仅适用于本项目自有研究代码、原创技术资料与可授权贡献。它不是 OSI 标准 MIT 许可证；不改变任何第三方游戏、BIOS、字体、工具或商标的权利和上游条款。参见 [许可范围](LICENSE-SCOPE.md) 和 [上游参考](third_party/NOTICE.md)。
+
 
 
