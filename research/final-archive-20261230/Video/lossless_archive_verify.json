@@ -1,0 +1,14 @@
+{
+  "raw_bytes": 23296808316,
+  "compressed_bytes": 2992763084,
+  "raw_sha256": "173c03ead600b54b664e001fd86331b0500ca877e9857f07a2d898a445b704fe",
+  "compressed_sha256": "1d64c33be1195b4e176233c4fcfa4667148d5a8e2d4ff9ba554d6532a525a017",
+  "decoded_stream_hashes": [
+    "0, 23226900480, 2f8833b45268f8fe1771d83383d4f871e36be5b1df07888a41489faa88eaff74",
+    "1,    69123840, 264bc9d15d17c95d948c3eb2d77e944649739e289cf0fd56fb38323ea76ca22c"
+  ],
+  "archive_matches_raw": true,
+  "decoded_identical": true,
+  "codec": "FFV1/FLAC",
+  "note": "Container timebase rational 5368709/268435455 vs 1/50 differs; exactly identical decoded video and PCM sample byte counts and SHA-256, with nominal 50 fps. AVI physical bytes are reproducible from actual source input route, not exact container after transcode."
+}

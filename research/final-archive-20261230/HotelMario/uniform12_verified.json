@@ -1,0 +1,28 @@
+{
+  "sha": "82ceb8c5ea6906b8767fa69ecc03704a3036aed63579ab81f6765b9e14ff7c95",
+  "source_r10_sha": "9c9459c7ecd62e4510563a3bce58c003c8b950ee1210e29c475568e28428f463",
+  "original_sha": "31cf7c28f4e7e7dcf731633bfcb4a5ae9459794aecfcd3d765df66d2442722f9",
+  "audio_sectors": 81703,
+  "audio_sha": "de5d142812555951d831549d28ed897e4012b44f3aa27d0cc3db73590cd71a99",
+  "same_audio": true,
+  "sector_count": 156100,
+  "all_24byte_headers_r10": true,
+  "form2_modified": 2003,
+  "form1_modified": 0,
+  "bad_edc": [],
+  "patch_inverse_correct": true,
+  "all_frames": 1347,
+  "successful_caption": 1338,
+  "empty_identical_bar_frames": 9,
+  "all_74_lines_have_caption": true,
+  "zero_pixels_outside_bar": true,
+  "frame_min_margin": 3,
+  "uniform_rect": [
+    0,
+    201,
+    384,
+    40
+  ],
+  "uniform_font": "Fusion Pixel 12px",
+  "other_ui_unchanged": true
+}

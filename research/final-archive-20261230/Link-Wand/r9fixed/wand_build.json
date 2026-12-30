@@ -1,0 +1,24 @@
+{
+  "game": "wand",
+  "base_sha": "5753224e979544d193e2582ac12eaaeb7d46eff7836e369c1383418318935ff1",
+  "target_sha": "be4b4324fe145d3f6048a0ae0688f3567fdaebd6a0ceb86777413b1f5f7a9634",
+  "geometry": [
+    0,
+    202,
+    384,
+    232
+  ],
+  "frames": 4255,
+  "lines": 165,
+  "changed_sectors": 8211,
+  "all_readback_exact": true,
+  "all_outside_fixed_frame_identical": true,
+  "all_same_bg_frame": true,
+  "encoding_routes": {
+    "0": 4255
+  },
+  "total_changed_pixels": 46831910,
+  "max_used": 14320,
+  "min_slack": 16,
+  "worst_slot": "186773"
+}

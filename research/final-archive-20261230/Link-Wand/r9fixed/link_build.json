@@ -1,0 +1,24 @@
+{
+  "game": "link",
+  "base_sha": "af76aadef54c64364025fc914522e38dd8f7418120237ad9618b703968d8c83b",
+  "target_sha": "5ef6e35f50612caca290924fe464e035159c6ed82055d3075a8f86f1280b2cba",
+  "geometry": [
+    0,
+    202,
+    384,
+    232
+  ],
+  "frames": 4543,
+  "lines": 149,
+  "changed_sectors": 8895,
+  "all_readback_exact": true,
+  "all_outside_fixed_frame_identical": true,
+  "all_same_bg_frame": true,
+  "encoding_routes": {
+    "0": 4543
+  },
+  "total_changed_pixels": 49928928,
+  "max_used": 14329,
+  "min_slack": 7,
+  "worst_slot": "168067"
+}

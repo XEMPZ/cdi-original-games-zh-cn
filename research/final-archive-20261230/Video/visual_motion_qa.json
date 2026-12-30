@@ -1,0 +1,179 @@
+{
+  "source_bin": "95c40854d74b68493201720ed31bb9e873ccba9713fc32f45f0a84cf9bdbaa19",
+  "sample_visual_matches": [
+    {
+      "clip": "title",
+      "source_frame": 4787,
+      "output_frame": 12,
+      "mean_gray_abs_error": 1.4496889114379883,
+      "correlation": 0.9983921654605324
+    },
+    {
+      "clip": "title",
+      "source_frame": 4875,
+      "output_frame": 100,
+      "mean_gray_abs_error": 1.4496889114379883,
+      "correlation": 0.998393564402744
+    },
+    {
+      "clip": "title",
+      "source_frame": 4962,
+      "output_frame": 187,
+      "mean_gray_abs_error": 1.4509549140930176,
+      "correlation": 0.9983927612547925
+    },
+    {
+      "clip": "opening",
+      "source_frame": 2212,
+      "output_frame": 212,
+      "mean_gray_abs_error": 1.9861111640930176,
+      "correlation": null
+    },
+    {
+      "clip": "opening",
+      "source_frame": 3700,
+      "output_frame": 1700,
+      "mean_gray_abs_error": 2.093135118484497,
+      "correlation": 0.9995342722358852
+    },
+    {
+      "clip": "opening",
+      "source_frame": 5187,
+      "output_frame": 3187,
+      "mean_gray_abs_error": 1.4267578125,
+      "correlation": 0.9984676193443641
+    },
+    {
+      "clip": "hotel_intro",
+      "source_frame": 5437,
+      "output_frame": 3212,
+      "mean_gray_abs_error": 1.4256365299224854,
+      "correlation": 0.9984720082962992
+    },
+    {
+      "clip": "hotel_intro",
+      "source_frame": 5850,
+      "output_frame": 3625,
+      "mean_gray_abs_error": 1.7969111204147339,
+      "correlation": 0.9996111228658985
+    },
+    {
+      "clip": "hotel_intro",
+      "source_frame": 6262,
+      "output_frame": 4037,
+      "mean_gray_abs_error": 1.0585576295852661,
+      "correlation": 0.9960037779129297
+    },
+    {
+      "clip": "stage1",
+      "source_frame": 6537,
+      "output_frame": 4062,
+      "mean_gray_abs_error": 1.0590277910232544,
+      "correlation": 0.9960014692221948
+    },
+    {
+      "clip": "stage1",
+      "source_frame": 7812,
+      "output_frame": 5337,
+      "mean_gray_abs_error": 2.2267072200775146,
+      "correlation": 0.9965209584397239
+    },
+    {
+      "clip": "stage1",
+      "source_frame": 9087,
+      "output_frame": 6612,
+      "mean_gray_abs_error": 1.4801794290542603,
+      "correlation": 0.9994811511448035
+    },
+    {
+      "clip": "stage2",
+      "source_frame": 9437,
+      "output_frame": 6637,
+      "mean_gray_abs_error": 1.482783555984497,
+      "correlation": 0.9995642482545165
+    },
+    {
+      "clip": "stage2",
+      "source_frame": 10737,
+      "output_frame": 7937,
+      "mean_gray_abs_error": 2.121961832046509,
+      "correlation": 0.9967914146288573
+    },
+    {
+      "clip": "stage2",
+      "source_frame": 12037,
+      "output_frame": 9237,
+      "mean_gray_abs_error": 1.4958405494689941,
+      "correlation": 0.9994581667586213
+    },
+    {
+      "clip": "stage3",
+      "source_frame": 12262,
+      "output_frame": 9262,
+      "mean_gray_abs_error": 1.4884620904922485,
+      "correlation": 0.9994671751680279
+    },
+    {
+      "clip": "stage3",
+      "source_frame": 15125,
+      "output_frame": 12125,
+      "mean_gray_abs_error": 2.156069040298462,
+      "correlation": 0.9965505354886852
+    },
+    {
+      "clip": "stage3",
+      "source_frame": 17987,
+      "output_frame": 14987,
+      "mean_gray_abs_error": 2.192744493484497,
+      "correlation": 0.9963517950098005
+    }
+  ],
+  "all_15000_frames_decoded": true,
+  "motion": [
+    {
+      "name": "title",
+      "frames": 200,
+      "unique": 35,
+      "changed_adjacent": 199,
+      "longest_identical_run_frames": 1
+    },
+    {
+      "name": "opening",
+      "frames": 3000,
+      "unique": 1931,
+      "changed_adjacent": 2173,
+      "longest_identical_run_frames": 220
+    },
+    {
+      "name": "hotel_intro",
+      "frames": 850,
+      "unique": 536,
+      "changed_adjacent": 557,
+      "longest_identical_run_frames": 96
+    },
+    {
+      "name": "stage1",
+      "frames": 2575,
+      "unique": 2440,
+      "changed_adjacent": 2506,
+      "longest_identical_run_frames": 21
+    },
+    {
+      "name": "stage2",
+      "frames": 2625,
+      "unique": 2412,
+      "changed_adjacent": 2434,
+      "longest_identical_run_frames": 96
+    },
+    {
+      "name": "stage3",
+      "frames": 5750,
+      "unique": 5621,
+      "changed_adjacent": 5628,
+      "longest_identical_run_frames": 97
+    }
+  ],
+  "state_trace_total": 3602,
+  "previous_route_prefix_equal": 3602,
+  "r9_trace_exact": false
+}

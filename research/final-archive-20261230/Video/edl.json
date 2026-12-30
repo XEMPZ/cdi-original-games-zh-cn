@@ -1,0 +1,157 @@
+{
+  "fps": 50,
+  "sample_rate": 48000,
+  "frames": 15000,
+  "clips": [
+    {
+      "name": "title",
+      "source_frames": [
+        4775,
+        4975
+      ],
+      "source_seconds": [
+        95.5,
+        99.5
+      ],
+      "source_pcm": [
+        4584000,
+        4776000
+      ],
+      "output_frames": [
+        0,
+        200
+      ],
+      "output_tc": [
+        "00:00:00",
+        "00:04:00"
+      ],
+      "description": "汉化标题实录（实际出现在开场之后，前置短展示）",
+      "audio_correlation": 0.9999553471393549
+    },
+    {
+      "name": "opening",
+      "source_frames": [
+        2200,
+        5200
+      ],
+      "source_seconds": [
+        44.0,
+        104.0
+      ],
+      "source_pcm": [
+        2112000,
+        4992000
+      ],
+      "output_frames": [
+        200,
+        3200
+      ],
+      "output_tc": [
+        "00:04:00",
+        "01:04:00"
+      ],
+      "description": "完整原声中文字幕开场，再进入中文标题与单人模式",
+      "audio_correlation": 0.9999738570992394
+    },
+    {
+      "name": "hotel_intro",
+      "source_frames": [
+        5425,
+        6275
+      ],
+      "source_seconds": [
+        108.5,
+        125.5
+      ],
+      "source_pcm": [
+        5208000,
+        6024000
+      ],
+      "output_frames": [
+        3200,
+        4050
+      ],
+      "output_tc": [
+        "01:04:00",
+        "01:21:00"
+      ],
+      "description": "选择新游戏，完整首关入场动画及卡片",
+      "audio_correlation": 0.9999896741033365
+    },
+    {
+      "name": "stage1",
+      "source_frames": [
+        6525,
+        9100
+      ],
+      "source_seconds": [
+        130.5,
+        182.0
+      ],
+      "source_pcm": [
+        6264000,
+        8736000
+      ],
+      "output_frames": [
+        4050,
+        6625
+      ],
+      "output_tc": [
+        "01:21:00",
+        "02:12:25"
+      ],
+      "description": "首关真实走跳关门、实际清关及阶段转换",
+      "audio_correlation": 0.9999815115452881
+    },
+    {
+      "name": "stage2",
+      "source_frames": [
+        9425,
+        12050
+      ],
+      "source_seconds": [
+        188.5,
+        241.0
+      ],
+      "source_pcm": [
+        9048000,
+        11568000
+      ],
+      "output_frames": [
+        6625,
+        9250
+      ],
+      "output_tc": [
+        "02:12:25",
+        "03:05:00"
+      ],
+      "description": "第二关启动、走跳敌人及真实清关",
+      "audio_correlation": 0.9999744134220698
+    },
+    {
+      "name": "stage3",
+      "source_frames": [
+        12250,
+        18000
+      ],
+      "source_seconds": [
+        245.0,
+        360.0
+      ],
+      "source_pcm": [
+        11760000,
+        17280000
+      ],
+      "output_frames": [
+        9250,
+        15000
+      ],
+      "output_tc": [
+        "03:05:00",
+        "05:00:00"
+      ],
+      "description": "第三关真实操作、跳跃、楼层转换和关门；未通关",
+      "audio_correlation": 0.9999833582653641
+    }
+  ]
+}

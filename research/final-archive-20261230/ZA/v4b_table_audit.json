@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "events": 885,
+  "entries": 420,
+  "candidate_sha256": "caed6469fd65c952804ea132fbb261eb9aac12aa609c9cbf5984477b8fe34bdb",
+  "table_sha256": "7a7b01a10b19fb19c2e4ffac6435e9389e5029bfde3578c4ded2253717840e9c",
+  "module_crc_valid": true
+}

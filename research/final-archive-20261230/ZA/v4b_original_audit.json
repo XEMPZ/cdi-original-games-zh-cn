@@ -1,0 +1,19 @@
+{
+  "original_sha256": "e085c631705160e36cff9ed0a0913c951c393341666879c587bd1d2cb0c8d238",
+  "candidate_sha256": "caed6469fd65c952804ea132fbb261eb9aac12aa609c9cbf5984477b8fe34bdb",
+  "sectors": 219900,
+  "audio_sectors": 84128,
+  "changed_sectors": 2005,
+  "changed_headers": 0,
+  "header_hashes": [
+    "a08b1a08f722cf38181db5845b47b5ad318ecf3d583d6c2ffb953c64e26cf6b2",
+    "a08b1a08f722cf38181db5845b47b5ad318ecf3d583d6c2ffb953c64e26cf6b2"
+  ],
+  "audio_hashes": [
+    "dbc4311fa901c2ff4079e151bd2d4cb15adf34bee7584705a5888e73f05ddc56",
+    "dbc4311fa901c2ff4079e151bd2d4cb15adf34bee7584705a5888e73f05ddc56"
+  ],
+  "bad_audio": [],
+  "bad_integrity": [],
+  "valid": true
+}

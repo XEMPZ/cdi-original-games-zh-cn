@@ -1,0 +1,32 @@
+[
+  {
+    "file": "ctc-epoch-40-avg-7-chunk-16-left-128.int8.onnx",
+    "bytes": 26093309,
+    "sha": "42a6baa700c5ced88f20e6d0d91b2a294c525c062e252f2b4ef605941078bcb3",
+    "local_sha": "42A6BAA700C5CED88F20E6D0D91B2A294C525C062E252F2B4EF605941078BCB3"
+  },
+  {
+    "file": "decoder-epoch-40-avg-7-chunk-16-left-128.int8.onnx",
+    "bytes": 304143,
+    "sha": "534d22257dbd050f82a2e17df6c553aab156f92a0d6ef9224178bc90bfa4a6fe",
+    "local_sha": "534D22257DBD050F82A2E17DF6C553AAB156F92A0D6EF9224178BC90BFA4A6FE"
+  },
+  {
+    "file": "encoder-epoch-40-avg-7-chunk-16-left-128.int8.onnx",
+    "bytes": 26216198,
+    "sha": "e020cb80d7fb07f7c9bdd55614935904c144523f2b5739f93d3f6030369b7f46",
+    "local_sha": "E020CB80D7FB07F7C9BDD55614935904C144523F2B5739F93D3F6030369B7F46"
+  },
+  {
+    "file": "joiner-epoch-40-avg-7-chunk-16-left-128.int8.onnx",
+    "bytes": 21019,
+    "sha": "86696f6e15fb7748dc92da81396d15b9009ecefbad3c0557106ec16d36f4b696",
+    "local_sha": "86696F6E15FB7748DC92DA81396D15B9009ECEFBAD3C0557106EC16D36F4B696"
+  },
+  {
+    "file": "tokens.txt",
+    "bytes": 236,
+    "sha": null,
+    "local_sha": "AF75161AC89A5A2AE504CB0DABCC553FA93A2BE65F9D1E12ED19F6CF42FEBDAA"
+  }
+]
