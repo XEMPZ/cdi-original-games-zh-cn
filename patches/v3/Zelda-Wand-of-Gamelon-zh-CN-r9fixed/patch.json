@@ -1,0 +1,13 @@
+{
+  "game": "wand",
+  "version": "r9fixed",
+  "source_size": 624484224,
+  "source_sha256": "7def89c471cba53e4f2c40ce9b8685d6dde5a842bba2f7016484c204d1bf7600",
+  "target_size": 624484224,
+  "target_sha256": "be4b4324fe145d3f6048a0ae0688f3567fdaebd6a0ceb86777413b1f5f7a9634",
+  "patch_filename": "Zelda-Wand-of-Gamelon-zh-CN-r9fixed.xdelta",
+  "patch_sha256": "9209e767ea7cc753bc421ac99b44ff645383de47b0f71633163f8ea81bcd51ff",
+  "cue_filename": "Zelda-Wand-of-Gamelon-zh-CN-r9fixed.cue",
+  "cue_sha256": "af7fea4703fb389d4a5c8af0bc4fc6c13277090db3a7183b96aa20d661ba3855",
+  "bin_filename": "Zelda-Wand-of-Gamelon-zh-CN-r9fixed.bin"
+}

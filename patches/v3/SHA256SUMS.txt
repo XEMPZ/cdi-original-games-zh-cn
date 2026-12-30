@@ -1,0 +1,4 @@
+87b45419e906ec780a24e52aa02bc552308599272500e1606f86fd7deb6884bf  Hotel-Mario-zh-CN-r12_uniform12_full-patch.zip
+87140301cd765d97deeacbccf831e984125983c33e45b420042370e9a4efca5b  Link-Faces-of-Evil-zh-CN-r9fixed-patch.zip
+a513cccedbf3b2a140d0c365ef34b111329d95ab16c791fef24782f8cf8dae40  Zelda-Wand-of-Gamelon-zh-CN-r9fixed-patch.zip
+5ac14fed3e7de2d0168a016dc31921a2daf51bfa56fbe86383c9fcc6b8ff2245  Zeldas-Adventure-zh-CN-edge39-repaint-patch.zip

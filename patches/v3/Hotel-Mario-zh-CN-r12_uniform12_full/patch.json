@@ -1,0 +1,13 @@
+{
+  "game": "hotel",
+  "version": "r12_uniform12_full",
+  "source_size": 367147200,
+  "source_sha256": "31cf7c28f4e7e7dcf731633bfcb4a5ae9459794aecfcd3d765df66d2442722f9",
+  "target_size": 367147200,
+  "target_sha256": "95c40854d74b68493201720ed31bb9e873ccba9713fc32f45f0a84cf9bdbaa19",
+  "patch_filename": "Hotel-Mario-zh-CN-r12_uniform12_full.xdelta",
+  "patch_sha256": "4021e9343df164320070b48c9326b52ae2deed23000e536732d67059507e097f",
+  "cue_filename": "Hotel-Mario-zh-CN-r12_uniform12_full.cue",
+  "cue_sha256": "da5fb62c841790eb267c0d3f17db130f8822b2a0cdc0c4b0040a8cb99e82345c",
+  "bin_filename": "Hotel-Mario-zh-CN-r12_uniform12_full.bin"
+}

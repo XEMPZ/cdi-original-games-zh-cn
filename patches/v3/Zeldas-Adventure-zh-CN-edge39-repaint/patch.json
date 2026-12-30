@@ -1,0 +1,13 @@
+{
+  "game": "za",
+  "version": "edge39-repaint",
+  "source_size": 517204800,
+  "source_sha256": "e085c631705160e36cff9ed0a0913c951c393341666879c587bd1d2cb0c8d238",
+  "target_size": 517204800,
+  "target_sha256": "caed6469fd65c952804ea132fbb261eb9aac12aa609c9cbf5984477b8fe34bdb",
+  "patch_filename": "Zeldas-Adventure-zh-CN-edge39-repaint.xdelta",
+  "patch_sha256": "5c95e0597edcf78bf05e7cca0f110c77f1ebf6014683d7ec563f9f9f9437902f",
+  "cue_filename": "Zeldas-Adventure-zh-CN-edge39-repaint.cue",
+  "cue_sha256": "4dbce4d44d66adf5fe89325a8fcce343f0d0d8d4c74981556f6375e425d383d2",
+  "bin_filename": "Zeldas-Adventure-zh-CN-edge39-repaint.bin"
+}

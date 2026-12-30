@@ -1,0 +1,42 @@
+{
+  "valid": true,
+  "version": "v3-experimental-uniform-r12-r9fixed-edge39",
+  "source_catalog": "images-v3.json",
+  "public_assets": {
+    "CD-i-Original-zh-CN-uniform-subtitles-v3-20261230.zip": {
+      "size": 4366589,
+      "sha256": "f58b567df363679c91f1820829afe4226e35445c520e710f3e4b62e2294c6143"
+    },
+    "Hotel-Mario-zh-CN-r12_uniform12_full-patch.zip": {
+      "size": 268710,
+      "sha256": "87b45419e906ec780a24e52aa02bc552308599272500e1606f86fd7deb6884bf"
+    },
+    "Link-Faces-of-Evil-zh-CN-r9fixed-patch.zip": {
+      "size": 2014984,
+      "sha256": "87140301cd765d97deeacbccf831e984125983c33e45b420042370e9a4efca5b"
+    },
+    "README-v3.md": {
+      "size": 2620,
+      "sha256": "d66ef1330fc0e8bee5883e364d443141987da45e67ed3c658f8c3aa47f6ca1d6"
+    },
+    "SHA256SUMS.txt": {
+      "size": 647,
+      "sha256": "7dbd522c1976c173d497cde7afd29bd1d51597b4ada753fd8ef542b2e0eb9a38"
+    },
+    "Zelda-Wand-of-Gamelon-zh-CN-r9fixed-patch.zip": {
+      "size": 1849507,
+      "sha256": "a513cccedbf3b2a140d0c365ef34b111329d95ab16c791fef24782f8cf8dae40"
+    },
+    "Zeldas-Adventure-zh-CN-edge39-repaint-patch.zip": {
+      "size": 216008,
+      "sha256": "5ac14fed3e7de2d0168a016dc31921a2daf51bfa56fbe86383c9fcc6b8ff2245"
+    }
+  },
+  "checks": [
+    "all four original direct xdelta decoded exact target SHA independently",
+    "all original audio sectors byte-identical",
+    "all changed sectors EDC/ECC checked",
+    "recursive archive whitelist; only xdelta, cue, patch metadata, application code and reports; no complete original media",
+    "historical development documentation annotated and preserved"
+  ]
+}
